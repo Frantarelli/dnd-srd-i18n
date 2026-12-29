@@ -1,0 +1,79 @@
+name: Revisión de Claude
+
+# Segunda capa: Claude lee cada pull request y deja el control «revision-claude» en verde o en rojo
+# (cómo y con qué límites: tools/review-pr.mjs; qué mira: .github/revision-claude.md).
+#
+# El pull request de un desconocido (desde un fork) NO corre solo: GitHub no le da la clave. Tampoco los de
+# Dependabot. Para revisarlos, el mantenedor va a Actions › Revisión de Claude › Run workflow y pone el número:
+# ahí corre el código de la rama principal, y el pull request entra solo como datos.
+on:
+  pull_request:
+    types: [opened, synchronize, reopened, ready_for_review, labeled, unlabeled]
+  workflow_dispatch:
+    inputs:
+      pr:
+        description: 'Número del pull request'
+        required: true
+
+permissions: {}
+
+jobs:
+  revisar:
+    # Una etiqueta cualquiera no gasta una revisión: solo la que la saltea.
+    if: >-
+      github.event_name == 'workflow_dispatch' ||
+      (github.event.pull_request.head.repo.full_name == github.repository &&
+       github.actor != 'dependabot[bot]' && !github.event.pull_request.draft &&
+       (!endsWith(github.event.action, 'labeled') || github.event.label.name == 'revisado-a-mano'))
+    # En el trabajo y no arriba: así una etiqueta que no corre nada tampoco corta una revisión en marcha.
+    concurrency:
+      group: revision-claude-${{ github.event.pull_request.number || inputs.pr }}
+      cancel-in-progress: true
+    runs-on: ubuntu-latest
+    timeout-minutes: 30
+    permissions:
+      contents: read
+      pull-requests: write # el comentario
+      statuses: write # el control «revision-claude»
+    env:
+      PR: ${{ github.event.pull_request.number || inputs.pr }}
+      WORK: ${{ github.workspace }}/trabajo
+      RESULT: ${{ github.workspace }}/revision.json
+      RULES: ${{ github.workspace }}/repo/.github/revision-claude.md
+      RUN_URL: ${{ github.server_url }}/${{ github.repository }}/actions/runs/${{ github.run_id }}
+    steps:
+      - name: El script y las reglas
+        uses: actions/checkout@3d3c42e5aac5ba805825da76410c181273ba90b1 # v7.0.1
+        with:
+          path: repo
+          persist-credentials: false
+      - run: mkdir -p "$WORK"
+      - name: Preparar
+        id: prep
+        env:
+          GH_TOKEN: ${{ github.token }}
+        run: node repo/tools/review-pr.mjs prepare
+      - name: El pull request, como datos
+        if: steps.prep.outputs.review == 'true'
+        uses: actions/checkout@3d3c42e5aac5ba805825da76410c181273ba90b1 # v7.0.1
+        with:
+          ref: refs/pull/${{ env.PR }}/head
+          path: trabajo/pr
+          fetch-depth: 0
+          persist-credentials: false
+      - name: Instalar Claude Code
+        if: steps.prep.outputs.review == 'true'
+        run: npm install -g @anthropic-ai/claude-code@2.1.358
+      - name: Revisar
+        if: steps.prep.outputs.review == 'true'
+        env:
+          CLAUDE_CODE_OAUTH_TOKEN: ${{ secrets.CLAUDE_CODE_OAUTH_TOKEN }}
+          SHA: ${{ steps.prep.outputs.sha }}
+        run: node repo/tools/review-pr.mjs review
+      - name: Publicar
+        # También si algo falló: el control queda en rojo, nunca en verde ni en espera.
+        if: ${{ !cancelled() && steps.prep.outputs.review == 'true' }}
+        env:
+          GH_TOKEN: ${{ github.token }}
+          SHA: ${{ steps.prep.outputs.sha }}
+        run: node repo/tools/review-pr.mjs publish
