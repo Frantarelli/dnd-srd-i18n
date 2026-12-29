@@ -1,10 +1,19 @@
-# dnd-srd-i18n
+# dnd-srd-i18n: D&D SRD translations in JSON
 
-The **D&D SRD 5.2.1 (2024 rules)** translated into several languages as **flat JSON files, ready to
-use in any project**, plus the tools to add and verify languages with AI assistance.
+Open translations of the **Dungeons & Dragons SRD 5.2.1 (2024 rules)**, kept separate from any app: **Spanish today, more
+languages to come**. They are **flat JSON files, one folder per language**: spells, monsters, classes, species, feats,
+equipment, magic items and a rules glossary, plus the tools to add and verify languages with AI assistance.
 
-Spanish (`es`) is complete: 8,803 texts (origin, spells, classes, items, magic items, creatures,
-glossary). Adding a language is adding a folder: see below.
+**Website:** <https://frantarelli.github.io/dnd-srd-i18n/>, with every name in English and Spanish.
+
+<!-- idiomas:inicio (lo escribe `npm run docs`) -->
+| Language | Status |
+|---|---|
+| English (`en`) | source text of the SRD |
+| Spanish (`es`) | 100 %, 8,803 texts |
+<!-- idiomas:fin -->
+
+Adding a language is adding a folder: see below.
 
 > **Honest status:** Spanish was translated with AI help and **reviewed by AI against the official
 > Spanish SRD**. A human has not reviewed it yet. Corrections are very welcome.

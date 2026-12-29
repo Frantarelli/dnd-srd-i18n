@@ -4,6 +4,15 @@ El formato sigue [Keep a Changelog](https://keepachangelog.com/es-ES/1.1.0/). La
 siguen [SemVer](https://semver.org/lang/es/): un cambio de **claves** o de **formato** es mayor;
 un idioma nuevo, menor; una corrección de texto, parche.
 
+## [Sin publicar]
+
+### Agregado
+- **Página web** (<https://frantarelli.github.io/dnd-srd-i18n/>), estática y gratis en GitHub Pages: qué es el proyecto, los
+  idiomas y todos los nombres en inglés y en cada idioma, con buscador. `tools/site.mjs` la arma con los datos.
+- **`llms.txt`**, un resumen para asistentes de IA, y los README con lo que alguien buscaría. La tabla de idiomas y la versión
+  salen de los datos (`npm run docs`): un idioma nuevo aparece solo.
+- `package.json` listo para publicarse en npm (palabras clave, repositorio, página).
+
 ## [0.13.0] — 2026-12-29
 
 ### Agregado

@@ -1,13 +1,51 @@
 {
   "name": "dnd-srd-i18n",
   "version": "0.13.0",
-  "description": "El SRD 5.2.1 de D&D (reglas 2024) traducido a varios idiomas: datos planos por idioma y las herramientas para sumar más.",
+  "description": "D&D SRD 5.2.1 (2024 rules) translations as plain JSON, one folder per language: Spanish and more to come. Traducción del SRD de D&D al español.",
+  "keywords": [
+    "dnd",
+    "dnd5e",
+    "dnd-5e",
+    "5e",
+    "5.5e",
+    "srd",
+    "srd-5.2.1",
+    "dungeons-and-dragons",
+    "ttrpg",
+    "rpg",
+    "i18n",
+    "translation",
+    "translations",
+    "localization",
+    "multilingual",
+    "json",
+    "dataset",
+    "spanish",
+    "español",
+    "traduccion",
+    "calabozos-y-dragones"
+  ],
+  "homepage": "https://frantarelli.github.io/dnd-srd-i18n/",
+  "bugs": {
+    "url": "https://github.com/Frantarelli/dnd-srd-i18n/issues"
+  },
+  "repository": {
+    "type": "git",
+    "url": "git+https://github.com/Frantarelli/dnd-srd-i18n.git"
+  },
+  "author": "Frantarelli (https://github.com/Frantarelli)",
   "type": "module",
   "license": "MIT AND CC-BY-4.0",
   "private": false,
   "files": [
     "data",
-    "tools",
+    "tools/*.mjs",
+    "tools/*.d.mts",
+    "tools/langs",
+    "tools/site",
+    "README.en.md",
+    "llms.txt",
+    "CHANGELOG.md",
     "ATTRIBUTION.md",
     "LICENSE-DATA.md",
     "LICENSE"
@@ -19,7 +57,9 @@
     "stale": "node tools/cli.mjs stale",
     "test": "node --test tools/test",
     "guard": "node tools/guard.mjs --base origin/main --head HEAD",
-    "summary-check": "node tools/cli.mjs summary-check"
+    "summary-check": "node tools/cli.mjs summary-check",
+    "docs": "node tools/site.mjs --docs",
+    "site": "node tools/site.mjs --out site"
   },
   "engines": {
     "node": ">=20"
