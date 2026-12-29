@@ -1,15 +1,22 @@
-# dnd-srd-i18n
+# dnd-srd-i18n: el SRD de D&D traducido, en JSON
 
 **English:** see [`README.en.md`](README.en.md) — everything to use the data and to contribute.
 
-El **SRD 5.2.1 de D&D (reglas 2024)** traducido a varios idiomas, como **archivos planos listos
-para usar en cualquier proyecto**, más las herramientas para sumar y verificar idiomas con ayuda
-de IA.
+Traducciones libres del **SRD 5.2.1 de Dungeons & Dragons (reglas 2024) al español y, a futuro, a más idiomas**,
+en un repositorio aparte de cualquier aplicación. Son **archivos JSON planos, una carpeta por idioma**: conjuros,
+criaturas, clases, especies, dotes, equipo, objetos mágicos y glosario de reglas. Incluye las herramientas para
+sumar y verificar idiomas con ayuda de IA.
 
+**Página web:** <https://frantarelli.github.io/dnd-srd-i18n/es/>, con todos los nombres en inglés y español.
+
+<!-- idiomas:inicio (lo escribe `npm run docs`) -->
 | Idioma | Estado |
 |---|---|
-| Español (`es`) | ✅ 100 % — 8803 textos (origen, hechizos, clases, objetos, objetos mágicos, criaturas, glosario) |
-| Otros | Ver [`docs/MANUAL.md`](docs/MANUAL.md) para sumar uno |
+| Inglés (`en`) | texto original del SRD |
+| Español (`es`) | 100 %, 8.803 textos |
+<!-- idiomas:fin -->
+
+Para sumar un idioma, ver [`docs/MANUAL.md`](docs/MANUAL.md).
 
 > **Estado honesto:** el español fue traducido con ayuda de IA y **revisado por IA contra el SRD
 > oficial en español**. Todavía no lo revisó una persona. Está abierto a correcciones.

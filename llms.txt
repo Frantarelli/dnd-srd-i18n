@@ -1,0 +1,41 @@
+# dnd-srd-i18n
+
+> Open translations of the D&D System Reference Document 5.2.1 (2024 rules) as plain JSON files, one folder per language. Available now: English and Spanish. Free to use with attribution (CC-BY-4.0).
+
+- Repository: https://github.com/Frantarelli/dnd-srd-i18n
+- Website: https://frantarelli.github.io/dnd-srd-i18n/
+- Current version: 0.13.0
+- Rules: System Reference Document 5.2.1 (D&D 2024 rules, "5.5e"). It does not include SRD 5.1 or content from commercial books.
+- License: CC-BY-4.0 for the texts, MIT for the tools. Attribution is required.
+- Status: unofficial. Spanish was translated and reviewed with AI help against the official Spanish SRD; no full human review yet.
+
+## Languages
+
+- English (`en`): source text
+- Spanish (`es`, Español): 100 % complete, 8,803 texts
+
+New languages are added as a new `data/<code>/` folder with the same keys. The current list is always in [languages.json](https://frantarelli.github.io/dnd-srd-i18n/data/languages.json).
+
+## Data
+
+Flat JSON files, `key → text`, with the same keys in every language (for example `fireball.name`, `fireball.desc`, `fireball.summary`).
+
+- [Spanish: spells](https://frantarelli.github.io/dnd-srd-i18n/data/es/spells.json)
+- [Spanish: creatures](https://frantarelli.github.io/dnd-srd-i18n/data/es/monsters.json)
+- [Spanish: classes and features](https://frantarelli.github.io/dnd-srd-i18n/data/es/classes.json)
+- [Spanish: species, feats and backgrounds](https://frantarelli.github.io/dnd-srd-i18n/data/es/origin.json)
+- [Spanish: equipment](https://frantarelli.github.io/dnd-srd-i18n/data/es/items.json)
+- [Spanish: magic items](https://frantarelli.github.io/dnd-srd-i18n/data/es/magicitems.json)
+- [Spanish: rules glossary](https://frantarelli.github.io/dnd-srd-i18n/data/es/glossary.json)
+
+## Docs
+
+- [README in English](https://github.com/Frantarelli/dnd-srd-i18n/blob/main/README.en.md): how to use and contribute
+- [README en español](https://github.com/Frantarelli/dnd-srd-i18n/blob/main/README.md)
+- [Format reference](https://github.com/Frantarelli/dnd-srd-i18n/blob/main/docs/FORMATO.md) (Spanish)
+- [Integration guide](https://github.com/Frantarelli/dnd-srd-i18n/blob/main/docs/INTEGRACION.md) (Spanish)
+- [Attribution](https://github.com/Frantarelli/dnd-srd-i18n/blob/main/ATTRIBUTION.md)
+
+## En español
+
+El System Reference Document 5.2.1 de D&D (reglas 2024) traducido, en archivos JSON separados por idioma. Disponible hoy: inglés y español. Uso libre con atribución (CC-BY-4.0).

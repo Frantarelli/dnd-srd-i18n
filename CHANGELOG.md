@@ -7,6 +7,11 @@ un idioma nuevo, menor; una corrección de texto, parche.
 ## [0.13.0] — 2026-12-29
 
 ### Agregado
+- **Página web** (<https://frantarelli.github.io/dnd-srd-i18n/>), estática y gratis en GitHub Pages: qué es el proyecto, los
+  idiomas y todos los nombres en inglés y en cada idioma, con buscador. `tools/site.mjs` la arma con los datos.
+- **`llms.txt`**, un resumen para asistentes de IA, y los README con lo que alguien buscaría. La tabla de idiomas y la versión
+  salen de los datos (`npm run docs`): un idioma nuevo aparece solo.
+- `package.json` listo para publicarse en npm (palabras clave, repositorio, página).
 - **471 resúmenes de tarjeta más**, en inglés y español: ahora son **1170 por idioma** (325 hechizos, 588 de criaturas, 242 de
   clase y 15 de especie). Con esto, todo hechizo, toda acción de criatura (también las legendarias) y todo rasgo tiene resumen o
   un texto oficial tan corto que no lo necesita. Quedan sin resumen a propósito las 6 listas de conjuros de clase y las
