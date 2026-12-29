@@ -4,19 +4,32 @@ El formato sigue [Keep a Changelog](https://keepachangelog.com/es-ES/1.1.0/). La
 siguen [SemVer](https://semver.org/lang/es/): un cambio de **claves** o de **formato** es mayor;
 un idioma nuevo, menor; una corrección de texto, parche.
 
-## [0.13.0] — 2026-10-19
+## [0.13.0] — 2026-12-29
 
 ### Agregado
-- **336 resúmenes de tarjeta más**, en inglés y español, con lo que hay **1035 por idioma**: 251 hechizos, 530 de criaturas
-  (se suman 118 rasgos especiales: regreso a la vida, auras, explosiones, ventaja por aliado…; las legendarias siguen sin
-  resumen), 241 de clase (se suman 218 rasgos y opciones: dotes de nivel, rasgos de subclase, invocaciones sobrenaturales,
-  metamagia…) y 13 de especie. Los escribió Gemma 3 12B en la PC (Ollama) y se verificaron **todos, uno por uno**, contra el
-  texto oficial en los dos idiomas: se corrigieron o escribieron a mano unos 100 (omisiones de lo que decide la mesa, efectos
-  invertidos como el del Pudín negro, tipos de criatura y glosario). Otros 60 quedan sin resumir a propósito («?»).
+- **471 resúmenes de tarjeta más**, en inglés y español: ahora son **1170 por idioma** (325 hechizos, 588 de criaturas, 242 de
+  clase y 15 de especie). Con esto, todo hechizo, toda acción de criatura (también las legendarias) y todo rasgo tiene resumen o
+  un texto oficial tan corto que no lo necesita. Quedan sin resumen a propósito las 6 listas de conjuros de clase y las
+  descripciones de ambientación de las criaturas. Una parte la escribió Gemma 3 12B y otra Claude; todos se verificaron contra
+  el texto oficial y pasan `summary-check`.
+- La descripción de **Invisibilidad mejorada**, que faltaba en los dos idiomas.
 
-### Conocido
-- El texto inglés de `circle-of-the-land.feature.druid_natures-sanctuary` repite el de «Recuperación natural»
-  (`druid_natural-recovery`): no es el rasgo de Santuario de la naturaleza del SRD. Su resumen queda en «?» hasta corregir el texto.
+### Corregido
+- **Círculo de la tierra (druida)**: «Protección de la naturaleza» traía el texto de «Santuario de la naturaleza», y este
+  repetía el de «Recuperación natural». Los dos tienen ahora su texto del SRD, en inglés y español.
+- **Unos 120 nombres en español** de rasgos de clase, rasgos de especie, dotes y criaturas pasan a ser los del SRD 5.2.1 oficial en
+  español (por ejemplo «Acción súbita», «Imponer las manos», «Juramento de entrega», «Acechador osgo», «Broza movediza»), también
+  donde otros textos los mencionan.
+- 23 textos en inglés de criaturas con restos de formato («Cone [Area of Effect]|XPHB|…») y tres nombres en inglés mal
+  escritos («Studdied Attacks», «Unarmoed Movement», «Magic Cunning»).
+- «Demiplano» pasa a «semiplano», como el conjuro oficial.
+
+### Quitado
+- La entrada `druid.feature.wild-shape-uses`: no era un rasgo sino una columna de una tabla, y su texto era «[Column data]».
+
+### Decisiones
+- Se mantienen términos de reglas propios de la guía de estilo aunque el SRD oficial en español use otros: Agotamiento,
+  Ensangrentado, bonificador de competencia, Retirarse y los «puntos de enfoque» del monje.
 
 ## [0.12.0] — 2026-10-18
 

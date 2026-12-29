@@ -3,7 +3,7 @@
 Una casilla por entrada; se marca cuando están traducidos TODOS sus textos.
 Generado: no se edita a mano.
 
-## ✅ origin — 30/30 entradas
+## ✅ origin — 50/50 entradas
 
 - [x] `species.dragonborn` — Dragonborn → Dracónido
 - [x] `species.dwarf` — Dwarf → Enano
@@ -17,16 +17,16 @@ Generado: no se edita a mano.
 - [x] `feats.ability-score-improvement` — Ability Score Improvement → Mejora de característica
 - [x] `feats.alert` — Alert → Alerta
 - [x] `feats.archery` — Archery → Tiro con arco
-- [x] `feats.boon-of-combat-prowess` — Boon of Combat Prowess → Don de destreza en combate
-- [x] `feats.boon-of-dimensional-travel` — Boon of Dimensional Travel → Don de viaje dimensional
+- [x] `feats.boon-of-combat-prowess` — Boon of Combat Prowess → Don de la pericia en combate
+- [x] `feats.boon-of-dimensional-travel` — Boon of Dimensional Travel → Don del viaje dimensional
 - [x] `feats.boon-of-fate` — Boon of Fate → Don del destino
-- [x] `feats.boon-of-irresistible-offense` — Boon of Irresistible Offense → Don de ofensiva irresistible
-- [x] `feats.boon-of-spell-recall` — Boon of Spell Recall → Don de recuerdo de conjuros
-- [x] `feats.boon-of-the-night-spirit` — Boon of the Night Spirit → Don del espíritu nocturno
+- [x] `feats.boon-of-irresistible-offense` — Boon of Irresistible Offense → Don del ataque imparable
+- [x] `feats.boon-of-spell-recall` — Boon of Spell Recall → Don del recuerdo de conjuros
+- [x] `feats.boon-of-the-night-spirit` — Boon of the Night Spirit → Don del espíritu de la noche
 - [x] `feats.boon-of-truesight` — Boon of Truesight → Don de la visión verdadera
 - [x] `feats.defense` — Defense → Defensa
-- [x] `feats.grappler` — Grappler → Agarrador
-- [x] `feats.great-weapon-fighting` — Great Weapon Fighting → Combate con armas grandes
+- [x] `feats.grappler` — Grappler → Apresador
+- [x] `feats.great-weapon-fighting` — Great Weapon Fighting → Combate con armas a dos manos
 - [x] `feats.magic-initiate` — Magic Initiate → Iniciado en la magia
 - [x] `feats.savage-attacker` — Savage Attacker → Atacante salvaje
 - [x] `feats.skilled` — Skilled → Habilidoso
@@ -35,6 +35,26 @@ Generado: no se edita a mano.
 - [x] `backgrounds.criminal` — Criminal
 - [x] `backgrounds.sage` — Sage → Sabio
 - [x] `backgrounds.soldier` — Soldier → Soldado
+- [x] `languages.common` — Common → Común
+- [x] `languages.draconic` — Draconic → Dracónico
+- [x] `languages.dwarvish` — Dwarvish → Enano
+- [x] `languages.elvish` — Elvish → Elfo
+- [x] `languages.giant` — Giant → Gigante
+- [x] `languages.gnomish` — Gnomish → Gnomo
+- [x] `languages.goblin` — Goblin
+- [x] `languages.halfling` — Halfling → Mediano
+- [x] `languages.orc` — Orc → Orco
+- [x] `languages.common-sign-language` — Common Sign Language → Lengua de signos común
+- [x] `alignments.LG` — Lawful Good → Legal bueno
+- [x] `alignments.NG` — Neutral Good → Neutral bueno
+- [x] `alignments.CG` — Chaotic Good → Caótico bueno
+- [x] `alignments.LN` — Lawful Neutral → Legal neutral
+- [x] `alignments.N` — Neutral
+- [x] `alignments.CN` — Chaotic Neutral → Caótico neutral
+- [x] `alignments.LE` — Lawful Evil → Legal malvado
+- [x] `alignments.NE` — Neutral Evil → Neutral malvado
+- [x] `alignments.CE` — Chaotic Evil → Caótico malvado
+- [x] `alignments.unaligned` — Unaligned → Sin alineamiento
 
 ## ✅ spells — 339/339 entradas
 
@@ -394,7 +414,7 @@ Generado: no se edita a mano.
 - [x] `hunter` — Hunter → Cazador
 - [x] `life-domain` — Life Domain → Dominio de la vida
 - [x] `monk` — Monk → Monje
-- [x] `oath-of-devotion` — Oath of Devotion → Juramento de devoción
+- [x] `oath-of-devotion` — Oath of Devotion → Juramento de entrega
 - [x] `paladin` — Paladin → Paladín
 - [x] `path-of-the-berserker` — Path of the Berserker → Senda del berserker
 - [x] `ranger` — Ranger → Explorador
@@ -2187,15 +2207,15 @@ Generado: no se edita a mano.
 - [x] `black-dragon-wyrmling` — Black Dragon Wyrmling → Cría de dragón negro
 - [x] `black-pudding` — Black Pudding → Pudin negro
 - [x] `blink-dog` — Blink Dog → Perro intermitente
-- [x] `blood-hawk` — Blood Hawk → Halcón sanguinario
+- [x] `blood-hawk` — Blood Hawk → Halcón sangriento
 - [x] `blue-dragon-wyrmling` — Blue Dragon Wyrmling → Cría de dragón azul
 - [x] `boar` — Boar → Jabalí
-- [x] `bone-devil` — Bone Devil → Diablo de hueso
+- [x] `bone-devil` — Bone Devil → Diablo óseo
 - [x] `brass-dragon-wyrmling` — Brass Dragon Wyrmling → Cría de dragón de oropel
 - [x] `bronze-dragon-wyrmling` — Bronze Dragon Wyrmling → Cría de dragón de bronce
 - [x] `brown-bear` — Brown Bear → Oso pardo
-- [x] `bugbear-stalker` — Bugbear Stalker → Acechador bugbear
-- [x] `bugbear-warrior` — Bugbear Warrior → Guerrero bugbear
+- [x] `bugbear-stalker` — Bugbear Stalker → Acechador osgo
+- [x] `bugbear-warrior` — Bugbear Warrior → Guerrero osgo
 - [x] `bulette` — Bulette
 - [x] `camel` — Camel → Camello
 - [x] `cat` — Cat → Gato
@@ -2311,7 +2331,7 @@ Generado: no se edita a mano.
 - [x] `hunter-shark` — Hunter Shark → Tiburón cazador
 - [x] `hydra` — Hydra → Hidra
 - [x] `hyena` — Hyena → Hiena
-- [x] `ice-devil` — Ice Devil → Diablo de hielo
+- [x] `ice-devil` — Ice Devil → Diablo gélido
 - [x] `ice-mephit` — Ice Mephit → Mephit de hielo
 - [x] `imp` — Imp → Diablillo
 - [x] `incubus` — Incubus → Íncubo
@@ -2392,7 +2412,7 @@ Generado: no se edita a mano.
 - [x] `sea-hag` — Sea Hag → Saga de los mares
 - [x] `seahorse` — Seahorse → Caballito de mar
 - [x] `shadow` — Shadow → Sombra
-- [x] `shambling-mound` — Shambling Mound → Montículo tambaleante
+- [x] `shambling-mound` — Shambling Mound → Broza movediza
 - [x] `shield-guardian` — Shield Guardian → Guardián escudo
 - [x] `shrieker-fungus` — Shrieker Fungus → Hongo chillón
 - [x] `silver-dragon-wyrmling` — Silver Dragon Wyrmling → Cría de dragón de plata
@@ -2430,7 +2450,7 @@ Generado: no se edita a mano.
 - [x] `tyrannosaurus-rex` — Tyrannosaurus Rex → Tiranosaurio rex
 - [x] `unicorn` — Unicorn → Unicornio
 - [x] `vampire` — Vampire → Vampiro
-- [x] `vampire-familiar` — Vampire Familiar → Familiar de vampiro
+- [x] `vampire-familiar` — Vampire Familiar → Siervo de vampiro
 - [x] `vampire-spawn` — Vampire Spawn → Siervo de vampiro
 - [x] `venomous-snake` — Venomous Snake → Serpiente venenosa
 - [x] `violet-fungus` — Violet Fungus → Hongo violeta

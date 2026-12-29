@@ -28,7 +28,7 @@ In English:
 ## Qué es cada cosa
 
 - `data/en/` es el **texto en inglés del SRD 5.2.1**, tal cual lo publica Open5e API v2
-  (documento `srd-2024`), sin cambios, separado en claves estables. **Salvo las claves `.summary`**
+  (documento `srd-2024`), separado en claves estables, con unas pocas correcciones contra el PDF oficial (detalladas en `CHANGELOG.md`). **Salvo las claves `.summary`**
   (ver abajo).
 - Las claves `<clave>.summary` (en `data/en/` y en cada idioma) son **resúmenes cortos adaptados** del
   texto oficial de la misma entrada, para mostrar en una tarjeta. Son una adaptación (escritos con ayuda

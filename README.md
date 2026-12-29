@@ -8,7 +8,7 @@ de IA.
 
 | Idioma | Estado |
 |---|---|
-| Español (`es`) | ✅ 100 % — 8773 textos (origen, hechizos, clases, objetos, objetos mágicos, criaturas, glosario) |
+| Español (`es`) | ✅ 100 % — 8803 textos (origen, hechizos, clases, objetos, objetos mágicos, criaturas, glosario) |
 | Otros | Ver [`docs/MANUAL.md`](docs/MANUAL.md) para sumar uno |
 
 > **Estado honesto:** el español fue traducido con ayuda de IA y **revisado por IA contra el SRD
@@ -46,7 +46,7 @@ data/es/spells.json   { "acid-arrow.name": "Flecha ácida", … }
 ### Desde un proyecto con npm
 
 ```json
-"dependencies": { "dnd-srd-i18n": "github:Frantarelli/dnd-srd-i18n#v0.1.1" }
+"dependencies": { "dnd-srd-i18n": "github:Frantarelli/dnd-srd-i18n#v0.13.0" }
 ```
 
 Los archivos quedan en `node_modules/dnd-srd-i18n/data/`. **Fijá siempre la versión** (la
