@@ -99,7 +99,7 @@ Un idioma sin `aliases.json` simplemente no tiene alternativas.
   "languages": {
     "es": {
       "name": "Español",
-      "translated": 8773, "total": 8773, "coverage": 1, "complete": true,
+      "translated": 8803, "total": 8803, "coverage": 1, "complete": true,
       "catalogs": { "spells": { "translated": 987, "total": 987 } /* … */ }
     }
   }

@@ -4,22 +4,22 @@
   "languages": {
     "es": {
       "name": "Español",
-      "translated": 8785,
-      "total": 8785,
+      "translated": 8803,
+      "total": 8803,
       "coverage": 1,
       "complete": true,
       "catalogs": {
         "origin": {
-          "translated": 177,
-          "total": 177
+          "translated": 221,
+          "total": 221
         },
         "spells": {
-          "translated": 987,
-          "total": 987
+          "translated": 988,
+          "total": 988
         },
         "classes": {
-          "translated": 534,
-          "total": 534
+          "translated": 641,
+          "total": 641
         },
         "items": {
           "translated": 1932,
@@ -34,8 +34,8 @@
           "total": 3006
         },
         "glossary": {
-          "translated": 616,
-          "total": 616
+          "translated": 482,
+          "total": 482
         }
       }
     }

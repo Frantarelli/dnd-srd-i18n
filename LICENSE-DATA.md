@@ -12,5 +12,5 @@ Podés copiarlos, adaptarlos y redistribuirlos, incluso con fines comerciales, *
 2. Indiques que los textos son una adaptación (traducción) y no una versión oficial.
 3. No sugieras que Wizards of the Coast ni los autores de este repositorio respaldan tu uso.
 
-Los textos en inglés (`data/en/`) son del SRD 5.2.1 sin cambios. Las traducciones son obras
+Los textos en inglés (`data/en/`) son del SRD 5.2.1, con los cambios que indica `ATTRIBUTION.md`. Las traducciones son obras
 derivadas y se ofrecen bajo la misma licencia.

@@ -7,13 +7,13 @@ El detalle de cada entrada está en `CHECKLIST.<idioma>.md`.
 
 | Catálogo | Textos | Caracteres | ES |
 |---|---:|---:|:---:|
-| origin | 177 | 16192 | ✅ 100 % (177/177) |
-| spells | 987 | 239359 | ✅ 100 % (987/987) |
-| classes | 534 | 130918 | ✅ 100 % (534/534) |
+| origin | 221 | 16662 | ✅ 100 % (221/221) |
+| spells | 988 | 239429 | ✅ 100 % (988/988) |
+| classes | 641 | 144479 | ✅ 100 % (641/641) |
 | items | 1932 | 409326 | ✅ 100 % (1932/1932) |
 | magicitems | 1533 | 379300 | ✅ 100 % (1533/1533) |
-| monsters | 3006 | 226409 | ✅ 100 % (3006/3006) |
-| glossary | 616 | 30157 | ✅ 100 % (616/616) |
+| monsters | 3006 | 225912 | ✅ 100 % (3006/3006) |
+| glossary | 482 | 25277 | ✅ 100 % (482/482) |
 
 Errores = lo que la validación rechaza (números que faltan, estructura rota, registro,
 unidades sin convertir, términos obligatorios). Para sumar un idioma:
@@ -28,5 +28,5 @@ unidades sin convertir, términos obligatorios). Para sumar un idioma:
 | classes | 0 | 2 |
 | items | 0 | 24 |
 | magicitems | 0 | 15 |
-| monsters | 0 | 72 |
-| glossary | 0 | 19 |
+| monsters | 0 | 3 |
+| glossary | 0 | 8 |

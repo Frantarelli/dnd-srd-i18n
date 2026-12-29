@@ -2,7 +2,7 @@
 
 Cómo traducir el contenido del SRD (reglas 2024) a **cualquier idioma** con ayuda de IA, sin
 perder fidelidad de reglas y gastando lo menos posible. Sale de traducir el SRD completo al
-español (8157 textos: origen, hechizos, clases, objetos, objetos mágicos y criaturas) y de
+español (8803 textos: origen, hechizos, clases, objetos, objetos mágicos, criaturas y glosario) y de
 medir cada paso. Todo lo que dice acá se probó; lo que no, está marcado como tal.
 
 > Este manual es **independiente del proveedor de IA**: los prompts y los controles sirven con

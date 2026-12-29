@@ -118,6 +118,13 @@ test('summary-merge publica, marca «?» y deja la huella; summary-check la vigi
   try {
     fs.cpSync(path.join(ROOT, 'tools'), path.join(root, 'tools'), { recursive: true });
     fs.cpSync(path.join(ROOT, 'data'), path.join(root, 'data'), { recursive: true });
+    // «wish» ya tiene resumen publicado: se lo quita de la copia para probar el camino del «?».
+    for (const l of ['en', 'es']) {
+      const file = path.join(root, `data/${l}/spells.json`);
+      const map = JSON.parse(fs.readFileSync(file, 'utf8'));
+      delete map['wish.summary'];
+      fs.writeFileSync(file, `${JSON.stringify(map, null, 2)}\n`);
+    }
     const cli = (...a) => execFileSync('node', [path.join(root, 'tools/cli.mjs'), ...a], { encoding: 'utf8', cwd: root });
     const en = path.join(root, 'lote.en.json');
     const es = path.join(root, 'lote.es.json');
