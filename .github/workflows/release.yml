@@ -24,11 +24,17 @@ jobs:
           npm test
       - name: Armar el ZIP
         run: |
-          zip -r "dnd-srd-i18n-${GITHUB_REF_NAME}.zip" data ATTRIBUTION.md LICENSE-DATA.md README.md
+          zip -r "dnd-srd-i18n-${GITHUB_REF_NAME}.zip" data ATTRIBUTION.md LICENSE-DATA.md README.md README.en.md llms.txt
       - name: Publicar
         env:
           GH_TOKEN: ${{ secrets.GITHUB_TOKEN }}
         run: |
+          ZIP="dnd-srd-i18n-${GITHUB_REF_NAME}.zip"
+          # Si la versión se creó desde la web de GitHub, la release ya existe: solo falta el ZIP.
+          if gh release view "${GITHUB_REF_NAME}" >/dev/null 2>&1; then
+            gh release upload "${GITHUB_REF_NAME}" "$ZIP" --clobber
+            exit 0
+          fi
           gh release create "${GITHUB_REF_NAME}" "dnd-srd-i18n-${GITHUB_REF_NAME}.zip" \
             --title "${GITHUB_REF_NAME}" \
             --notes "Datos del SRD 5.2.1 traducidos. Ver CHANGELOG.md y data/languages.json (idiomas disponibles y cobertura). Atribución y licencia: ATTRIBUTION.md y LICENSE-DATA.md."
