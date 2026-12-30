@@ -4,6 +4,14 @@ El formato sigue [Keep a Changelog](https://keepachangelog.com/es-ES/1.1.0/). La
 siguen [SemVer](https://semver.org/lang/es/): un cambio de **claves** o de **formato** es mayor;
 un idioma nuevo, menor; una corrección de texto, parche.
 
+## [Sin publicar]
+
+### Agregado
+- El paquete está en npm: `npm install dnd-srd-i18n`. Cada versión publicada en GitHub se sube sola, sin claves guardadas.
+
+### Cambiado
+- Los flujos usan `actions/checkout` 7.0.1 y `actions/setup-node` 7.2.0.
+
 ## [0.13.0] — 2026-12-29
 
 ### Agregado

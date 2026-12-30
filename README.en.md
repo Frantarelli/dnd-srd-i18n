@@ -45,7 +45,7 @@ data/es/spells.json   { "acid-arrow.name": "Flecha ácida", … }
 - **Keys are stable and never renamed.** If a key is missing in a language, fall back to English.
 - Only prose and names are here; structured data (level, dice, costs) comes from the SRD data
   (e.g. [Open5e](https://open5e.com)) and is joined by key.
-- With npm: `"dnd-srd-i18n": "github:Frantarelli/dnd-srd-i18n#v0.13.0"` — **always pin the tag**.
+- With npm: `npm install dnd-srd-i18n --save-exact` (it **pins the version**).
 - Developers: [`docs/INTEGRACION.md`](docs/INTEGRACION.md) (integration) and
   [`docs/FORMATO.md`](docs/FORMATO.md) (exact format and guarantees). Both are in Spanish, with
   code samples you can read as they are.
