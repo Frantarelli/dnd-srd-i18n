@@ -2154,339 +2154,339 @@ Generado: no se edita a mano.
 - [ ] `winged-boots` — Winged Boots
 - [ ] `wings-of-flying` — Wings of Flying
 
-## ⬜ monsters — 0/331 entradas
+## 🟡 monsters — 285/331 entradas
 
-- [ ] `aboleth` — Aboleth
-- [ ] `adult-black-dragon` — Adult Black Dragon
-- [ ] `adult-blue-dragon` — Adult Blue Dragon
-- [ ] `adult-brass-dragon` — Adult Brass Dragon
-- [ ] `adult-bronze-dragon` — Adult Bronze Dragon
-- [ ] `adult-copper-dragon` — Adult Copper Dragon
-- [ ] `adult-gold-dragon` — Adult Gold Dragon
-- [ ] `adult-green-dragon` — Adult Green Dragon
-- [ ] `adult-red-dragon` — Adult Red Dragon
-- [ ] `adult-silver-dragon` — Adult Silver Dragon
-- [ ] `adult-white-dragon` — Adult White Dragon
-- [ ] `air-elemental` — Air Elemental
-- [ ] `allosaurus` — Allosaurus
-- [ ] `ancient-black-dragon` — Ancient Black Dragon
-- [ ] `ancient-blue-dragon` — Ancient Blue Dragon
-- [ ] `ancient-brass-dragon` — Ancient Brass Dragon
-- [ ] `ancient-bronze-dragon` — Ancient Bronze Dragon
-- [ ] `ancient-copper-dragon` — Ancient Copper Dragon
-- [ ] `ancient-gold-dragon` — Ancient Gold Dragon
-- [ ] `ancient-green-dragon` — Ancient Green Dragon
-- [ ] `ancient-red-dragon` — Ancient Red Dragon
-- [ ] `ancient-silver-dragon` — Ancient Silver Dragon
-- [ ] `ancient-white-dragon` — Ancient White Dragon
-- [ ] `animated-armor` — Animated Armor
-- [ ] `animated-flying-sword` — Animated Flying Sword
-- [ ] `animated-rug-of-smothering` — Animated Rug of Smothering
-- [ ] `ankheg` — Ankheg
-- [ ] `ankylosaurus` — Ankylosaurus
-- [ ] `ape` — Ape
-- [ ] `archelon` — Archelon
-- [ ] `archmage` — Archmage
+- [x] `aboleth` — Aboleth
+- [x] `adult-black-dragon` — Adult Black Dragon → Dragon noir adulte
+- [x] `adult-blue-dragon` — Adult Blue Dragon → Dragon bleu adulte
+- [x] `adult-brass-dragon` — Adult Brass Dragon → Dragon d'airain adulte
+- [x] `adult-bronze-dragon` — Adult Bronze Dragon → Dragon de bronze adulte
+- [x] `adult-copper-dragon` — Adult Copper Dragon → Dragon de cuivre adulte
+- [x] `adult-gold-dragon` — Adult Gold Dragon → Dragon d'or adulte
+- [x] `adult-green-dragon` — Adult Green Dragon → Dragon vert adulte
+- [x] `adult-red-dragon` — Adult Red Dragon → Dragon rouge adulte
+- [x] `adult-silver-dragon` — Adult Silver Dragon → Dragon d'argent adulte
+- [x] `adult-white-dragon` — Adult White Dragon → Dragon blanc adulte
+- [x] `air-elemental` — Air Elemental → Élémentaire de l'air
+- [x] `allosaurus` — Allosaurus → Allosaure
+- [x] `ancient-black-dragon` — Ancient Black Dragon → Dragon noir vénérable
+- [x] `ancient-blue-dragon` — Ancient Blue Dragon → Dragon bleu vénérable
+- [x] `ancient-brass-dragon` — Ancient Brass Dragon → Dragon d'airain vénérable
+- [x] `ancient-bronze-dragon` — Ancient Bronze Dragon → Dragon de bronze vénérable
+- [x] `ancient-copper-dragon` — Ancient Copper Dragon → Dragon de cuivre vénérable
+- [x] `ancient-gold-dragon` — Ancient Gold Dragon → Dragon d'or vénérable
+- [x] `ancient-green-dragon` — Ancient Green Dragon → Dragon vert vénérable
+- [x] `ancient-red-dragon` — Ancient Red Dragon → Dragon rouge vénérable
+- [x] `ancient-silver-dragon` — Ancient Silver Dragon → Dragon d'argent vénérable
+- [x] `ancient-white-dragon` — Ancient White Dragon → Dragon blanc vénérable
+- [x] `animated-armor` — Animated Armor → Armure animée
+- [x] `animated-flying-sword` — Animated Flying Sword → Épée volante
+- [x] `animated-rug-of-smothering` — Animated Rug of Smothering → Tapis étrangleur
+- [x] `ankheg` — Ankheg
+- [x] `ankylosaurus` — Ankylosaurus → Ankylosaure
+- [x] `ape` — Ape → Grand singe
+- [x] `archelon` — Archelon → Archélon
+- [ ] `archmage` — Archmage → Archimage
 - [ ] `assassin` — Assassin
-- [ ] `awakened-shrub` — Awakened Shrub
-- [ ] `awakened-tree` — Awakened Tree
-- [ ] `axe-beak` — Axe Beak
-- [ ] `azer-sentinel` — Azer Sentinel
-- [ ] `baboon` — Baboon
-- [ ] `badger` — Badger
-- [ ] `balor` — Balor
+- [ ] `awakened-shrub` — Awakened Shrub → Arbuste éveillé
+- [ ] `awakened-tree` — Awakened Tree → Arbre éveillé
+- [ ] `axe-beak` — Axe Beak → Autrache
+- [x] `azer-sentinel` — Azer Sentinel → Sentinelle azer
+- [x] `baboon` — Baboon → Babouin
+- [x] `badger` — Badger → Blaireau
+- [x] `balor` — Balor
 - [ ] `bandit` — Bandit
-- [ ] `bandit-captain` — Bandit Captain
-- [ ] `barbed-devil` — Barbed Devil
-- [ ] `basilisk` — Basilisk
-- [ ] `bat` — Bat
-- [ ] `bearded-devil` — Bearded Devil
-- [ ] `behir` — Behir
+- [ ] `bandit-captain` — Bandit Captain → Chef de bande
+- [x] `barbed-devil` — Barbed Devil → Diable barbelé
+- [x] `basilisk` — Basilisk → Basilic
+- [x] `bat` — Bat → Chauve-souris
+- [x] `bearded-devil` — Bearded Devil → Diable barbu
+- [x] `behir` — Behir → Béhir
 - [ ] `berserker` — Berserker
-- [ ] `black-bear` — Black Bear
-- [ ] `black-dragon-wyrmling` — Black Dragon Wyrmling
-- [ ] `black-pudding` — Black Pudding
-- [ ] `blink-dog` — Blink Dog
-- [ ] `blood-hawk` — Blood Hawk
-- [ ] `blue-dragon-wyrmling` — Blue Dragon Wyrmling
-- [ ] `boar` — Boar
-- [ ] `bone-devil` — Bone Devil
-- [ ] `brass-dragon-wyrmling` — Brass Dragon Wyrmling
-- [ ] `bronze-dragon-wyrmling` — Bronze Dragon Wyrmling
-- [ ] `brown-bear` — Brown Bear
-- [ ] `bugbear-stalker` — Bugbear Stalker
-- [ ] `bugbear-warrior` — Bugbear Warrior
-- [ ] `bulette` — Bulette
-- [ ] `camel` — Camel
-- [ ] `cat` — Cat
-- [ ] `centaur-trooper` — Centaur Trooper
-- [ ] `chain-devil` — Chain Devil
-- [ ] `chimera` — Chimera
-- [ ] `chuul` — Chuul
-- [ ] `clay-golem` — Clay Golem
-- [ ] `cloaker` — Cloaker
-- [ ] `cloud-giant` — Cloud Giant
-- [ ] `cockatrice` — Cockatrice
-- [ ] `commoner` — Commoner
-- [ ] `constrictor-snake` — Constrictor Snake
-- [ ] `copper-dragon-wyrmling` — Copper Dragon Wyrmling
-- [ ] `couatl` — Couatl
-- [ ] `crab` — Crab
-- [ ] `crocodile` — Crocodile
-- [ ] `cultist` — Cultist
-- [ ] `cultist-fanatic` — Cultist Fanatic
-- [ ] `darkmantle` — Darkmantle
-- [ ] `death-dog` — Death Dog
-- [ ] `deer` — Deer
-- [ ] `deva` — Deva
-- [ ] `dire-wolf` — Dire Wolf
-- [ ] `djinni` — Djinni
-- [ ] `doppelganger` — Doppelganger
-- [ ] `draft-horse` — Draft Horse
-- [ ] `dragon-turtle` — Dragon Turtle
-- [ ] `dretch` — Dretch
-- [ ] `drider` — Drider
-- [ ] `druid` — Druid
-- [ ] `dryad` — Dryad
-- [ ] `dust-mephit` — Dust Mephit
-- [ ] `eagle` — Eagle
-- [ ] `earth-elemental` — Earth Elemental
-- [ ] `efreeti` — Efreeti
-- [ ] `elephant` — Elephant
-- [ ] `elk` — Elk
-- [ ] `erinyes` — Erinyes
-- [ ] `ettercap` — Ettercap
-- [ ] `ettin` — Ettin
-- [ ] `fire-elemental` — Fire Elemental
-- [ ] `fire-giant` — Fire Giant
-- [ ] `flesh-golem` — Flesh Golem
-- [ ] `flying-snake` — Flying Snake
-- [ ] `frog` — Frog
-- [ ] `frost-giant` — Frost Giant
-- [ ] `gargoyle` — Gargoyle
-- [ ] `gelatinous-cube` — Gelatinous Cube
-- [ ] `ghast` — Ghast
-- [ ] `ghost` — Ghost
-- [ ] `ghoul` — Ghoul
-- [ ] `giant-ape` — Giant Ape
-- [ ] `giant-badger` — Giant Badger
-- [ ] `giant-bat` — Giant Bat
-- [ ] `giant-boar` — Giant Boar
-- [ ] `giant-centipede` — Giant Centipede
-- [ ] `giant-constrictor-snake` — Giant Constrictor Snake
-- [ ] `giant-crab` — Giant Crab
-- [ ] `giant-crocodile` — Giant Crocodile
-- [ ] `giant-eagle` — Giant Eagle
-- [ ] `giant-elk` — Giant Elk
-- [ ] `giant-fire-beetle` — Giant Fire Beetle
+- [x] `black-bear` — Black Bear → Ours noir
+- [x] `black-dragon-wyrmling` — Black Dragon Wyrmling → Dragonnet noir
+- [x] `black-pudding` — Black Pudding → Pouding noir
+- [ ] `blink-dog` — Blink Dog → Chien esquiveur
+- [ ] `blood-hawk` — Blood Hawk → Faucon de sang
+- [x] `blue-dragon-wyrmling` — Blue Dragon Wyrmling → Dragonnet bleu
+- [x] `boar` — Boar → Sanglier
+- [x] `bone-devil` — Bone Devil → Diable osseux
+- [x] `brass-dragon-wyrmling` — Brass Dragon Wyrmling → Dragonnet d'airain
+- [x] `bronze-dragon-wyrmling` — Bronze Dragon Wyrmling → Dragonnet de bronze
+- [x] `brown-bear` — Brown Bear → Ours brun
+- [x] `bugbear-stalker` — Bugbear Stalker → Traqueur gobelours
+- [x] `bugbear-warrior` — Bugbear Warrior → Combattant gobelours
+- [x] `bulette` — Bulette
+- [x] `camel` — Camel → Chameau
+- [x] `cat` — Cat → Chat
+- [x] `centaur-trooper` — Centaur Trooper → Soldat centaure
+- [x] `chain-devil` — Chain Devil → Diable des chaînes
+- [x] `chimera` — Chimera → Chimère
+- [x] `chuul` — Chuul → Chtuul
+- [x] `clay-golem` — Clay Golem → Golem d'argile
+- [x] `cloaker` — Cloaker → Manteleur
+- [x] `cloud-giant` — Cloud Giant → Géant des nuages
+- [x] `cockatrice` — Cockatrice
+- [ ] `commoner` — Commoner → Roturier
+- [x] `constrictor-snake` — Constrictor Snake → Serpent constricteur
+- [x] `copper-dragon-wyrmling` — Copper Dragon Wyrmling → Dragonnet de cuivre
+- [x] `couatl` — Couatl
+- [x] `crab` — Crab → Crabe
+- [x] `crocodile` — Crocodile
+- [ ] `cultist` — Cultist → Sectateur
+- [ ] `cultist-fanatic` — Cultist Fanatic → Fanatique de secte
+- [x] `darkmantle` — Darkmantle → Mante obscure
+- [ ] `death-dog` — Death Dog → Chien du trépas
+- [x] `deer` — Deer → Petit cervidé
+- [x] `deva` — Deva → Déva
+- [x] `dire-wolf` — Dire Wolf → Loup sanguinaire
+- [x] `djinni` — Djinni → Djinn
+- [x] `doppelganger` — Doppelganger
+- [x] `draft-horse` — Draft Horse → Cheval de trait
+- [x] `dragon-turtle` — Dragon Turtle → Dragon-tortue
+- [x] `dretch` — Dretch
+- [x] `drider` — Drider
+- [ ] `druid` — Druid → Druide
+- [x] `dryad` — Dryad → Dryade
+- [x] `dust-mephit` — Dust Mephit → Méphite poussiéreux
+- [x] `eagle` — Eagle → Aigle
+- [x] `earth-elemental` — Earth Elemental → Élémentaire de la terre
+- [x] `efreeti` — Efreeti → Éfrit
+- [x] `elephant` — Elephant → Éléphant
+- [x] `elk` — Elk → Grand cervidé
+- [x] `erinyes` — Erinyes → Érinye
+- [x] `ettercap` — Ettercap
+- [x] `ettin` — Ettin
+- [x] `fire-elemental` — Fire Elemental → Élémentaire du feu
+- [x] `fire-giant` — Fire Giant → Géant du feu
+- [x] `flesh-golem` — Flesh Golem → Golem de chair
+- [ ] `flying-snake` — Flying Snake → Serpent volant
+- [ ] `frog` — Frog → Grenouille
+- [x] `frost-giant` — Frost Giant → Géant du givre
+- [x] `gargoyle` — Gargoyle → Gargouille
+- [x] `gelatinous-cube` — Gelatinous Cube → Cube gélatineux
+- [x] `ghast` — Ghast → Blême
+- [x] `ghost` — Ghost → Fantôme
+- [x] `ghoul` — Ghoul → Goule
+- [x] `giant-ape` — Giant Ape → Singe géant
+- [x] `giant-badger` — Giant Badger → Blaireau géant
+- [x] `giant-bat` — Giant Bat → Chauve-souris géante
+- [x] `giant-boar` — Giant Boar → Sanglier géant
+- [x] `giant-centipede` — Giant Centipede → Mille-pattes géant
+- [x] `giant-constrictor-snake` — Giant Constrictor Snake → Serpent constricteur géant
+- [x] `giant-crab` — Giant Crab → Crabe géant
+- [x] `giant-crocodile` — Giant Crocodile → Crocodile géant
+- [ ] `giant-eagle` — Giant Eagle → Aigle géant
+- [ ] `giant-elk` — Giant Elk → Cervidé géant
+- [ ] `giant-fire-beetle` — Giant Fire Beetle → Scarabée de feu géant
 - [ ] `giant-fly` — Giant Fly
-- [ ] `giant-frog` — Giant Frog
-- [ ] `giant-goat` — Giant Goat
-- [ ] `giant-hyena` — Giant Hyena
-- [ ] `giant-lizard` — Giant Lizard
-- [ ] `giant-octopus` — Giant Octopus
-- [ ] `giant-owl` — Giant Owl
-- [ ] `giant-rat` — Giant Rat
-- [ ] `giant-scorpion` — Giant Scorpion
-- [ ] `giant-seahorse` — Giant Seahorse
-- [ ] `giant-shark` — Giant Shark
-- [ ] `giant-spider` — Giant Spider
-- [ ] `giant-toad` — Giant Toad
-- [ ] `giant-venomous-snake` — Giant Venomous Snake
-- [ ] `giant-vulture` — Giant Vulture
-- [ ] `giant-wasp` — Giant Wasp
-- [ ] `giant-weasel` — Giant Weasel
-- [ ] `giant-wolf-spider` — Giant Wolf Spider
-- [ ] `gibbering-mouther` — Gibbering Mouther
-- [ ] `glabrezu` — Glabrezu
-- [ ] `gladiator` — Gladiator
-- [ ] `gnoll-warrior` — Gnoll Warrior
-- [ ] `goat` — Goat
-- [ ] `goblin-boss` — Goblin Boss
-- [ ] `goblin-minion` — Goblin Minion
-- [ ] `goblin-warrior` — Goblin Warrior
-- [ ] `gold-dragon-wyrmling` — Gold Dragon Wyrmling
-- [ ] `gorgon` — Gorgon
-- [ ] `gray-ooze` — Gray Ooze
-- [ ] `green-dragon-wyrmling` — Green Dragon Wyrmling
-- [ ] `green-hag` — Green Hag
-- [ ] `grick` — Grick
-- [ ] `griffon` — Griffon
-- [ ] `grimlock` — Grimlock
-- [ ] `guard` — Guard
-- [ ] `guard-captain` — Guard Captain
-- [ ] `guardian-naga` — Guardian Naga
-- [ ] `half-dragon` — Half-Dragon
-- [ ] `harpy` — Harpy
-- [ ] `hawk` — Hawk
-- [ ] `hell-hound` — Hell Hound
-- [ ] `hezrou` — Hezrou
-- [ ] `hill-giant` — Hill Giant
-- [ ] `hippogriff` — Hippogriff
-- [ ] `hippopotamus` — Hippopotamus
-- [ ] `hobgoblin-captain` — Hobgoblin Captain
-- [ ] `hobgoblin-warrior` — Hobgoblin Warrior
-- [ ] `homunculus` — Homunculus
-- [ ] `horned-devil` — Horned Devil
-- [ ] `hunter-shark` — Hunter Shark
-- [ ] `hydra` — Hydra
-- [ ] `hyena` — Hyena
-- [ ] `ice-devil` — Ice Devil
-- [ ] `ice-mephit` — Ice Mephit
-- [ ] `imp` — Imp
-- [ ] `incubus` — Incubus
-- [ ] `invisible-stalker` — Invisible Stalker
-- [ ] `iron-golem` — Iron Golem
-- [ ] `jackal` — Jackal
-- [ ] `killer-whale` — Killer Whale
-- [ ] `knight` — Knight
-- [ ] `kobold-warrior` — Kobold Warrior
-- [ ] `kraken` — Kraken
-- [ ] `lamia` — Lamia
-- [ ] `lemure` — Lemure
-- [ ] `lich` — Lich
-- [ ] `lion` — Lion
-- [ ] `lizard` — Lizard
+- [x] `giant-frog` — Giant Frog → Grenouille géante
+- [x] `giant-goat` — Giant Goat → Chèvre géante
+- [x] `giant-hyena` — Giant Hyena → Hyène géante
+- [ ] `giant-lizard` — Giant Lizard → Lézard géant
+- [x] `giant-octopus` — Giant Octopus → Pieuvre géante
+- [ ] `giant-owl` — Giant Owl → Chouette géante
+- [x] `giant-rat` — Giant Rat → Rat géant
+- [x] `giant-scorpion` — Giant Scorpion → Scorpion géant
+- [x] `giant-seahorse` — Giant Seahorse → Hippocampe géant
+- [ ] `giant-shark` — Giant Shark → Requin géant
+- [ ] `giant-spider` — Giant Spider → Araignée géante
+- [x] `giant-toad` — Giant Toad → Crapaud géant
+- [x] `giant-venomous-snake` — Giant Venomous Snake → Serpent venimeux géant
+- [x] `giant-vulture` — Giant Vulture → Vautour géant
+- [x] `giant-wasp` — Giant Wasp → Guêpe géante
+- [x] `giant-weasel` — Giant Weasel → Belette géante
+- [ ] `giant-wolf-spider` — Giant Wolf Spider → Araignée-loup géante
+- [x] `gibbering-mouther` — Gibbering Mouther → Babélien
+- [x] `glabrezu` — Glabrezu
+- [ ] `gladiator` — Gladiator → Gladiateur
+- [x] `gnoll-warrior` — Gnoll Warrior → Combattant gnoll
+- [x] `goat` — Goat → Chèvre
+- [x] `goblin-boss` — Goblin Boss → Chef gobelin
+- [x] `goblin-minion` — Goblin Minion → Sbire gobelin
+- [x] `goblin-warrior` — Goblin Warrior → Combattant gobelin
+- [x] `gold-dragon-wyrmling` — Gold Dragon Wyrmling → Dragonnet d'or
+- [x] `gorgon` — Gorgon → Gorgone
+- [x] `gray-ooze` — Gray Ooze → Vase grise
+- [x] `green-dragon-wyrmling` — Green Dragon Wyrmling → Dragonnet vert
+- [x] `green-hag` — Green Hag → Guenaude verte
+- [x] `grick` — Grick
+- [x] `griffon` — Griffon
+- [x] `grimlock` — Grimlock → Torve
+- [ ] `guard` — Guard → Garde
+- [x] `guard-captain` — Guard Captain → Capitaine de la garde
+- [x] `guardian-naga` — Guardian Naga → Naga gardien
+- [x] `half-dragon` — Half-Dragon → Demi-dragon
+- [x] `harpy` — Harpy → Harpie
+- [x] `hawk` — Hawk → Faucon
+- [x] `hell-hound` — Hell Hound → Molosse infernal
+- [x] `hezrou` — Hezrou
+- [x] `hill-giant` — Hill Giant → Géant des collines
+- [x] `hippogriff` — Hippogriff → Hippogriffe
+- [x] `hippopotamus` — Hippopotamus → Hippopotame
+- [x] `hobgoblin-captain` — Hobgoblin Captain → Capitaine hobgobelin
+- [x] `hobgoblin-warrior` — Hobgoblin Warrior → Combattant hobgobelin
+- [x] `homunculus` — Homunculus → Homoncule
+- [x] `horned-devil` — Horned Devil → Diable cornu
+- [ ] `hunter-shark` — Hunter Shark → Requin-chasseur
+- [x] `hydra` — Hydra → Hydre
+- [x] `hyena` — Hyena → Hyène
+- [x] `ice-devil` — Ice Devil → Diable gelé
+- [x] `ice-mephit` — Ice Mephit → Méphite gelé
+- [x] `imp` — Imp → Diablotin
+- [x] `incubus` — Incubus → Incube
+- [x] `invisible-stalker` — Invisible Stalker → Traqueur invisible
+- [x] `iron-golem` — Iron Golem → Golem de fer
+- [x] `jackal` — Jackal → Chacal
+- [x] `killer-whale` — Killer Whale → Épaulard
+- [ ] `knight` — Knight → Chevalier
+- [x] `kobold-warrior` — Kobold Warrior → Combattant kobold
+- [x] `kraken` — Kraken
+- [x] `lamia` — Lamia → Lamie
+- [x] `lemure` — Lemure → Lémure
+- [x] `lich` — Lich → Liche
+- [x] `lion` — Lion
+- [x] `lizard` — Lizard → Lézard
 - [ ] `mage` — Mage
-- [ ] `magma-mephit` — Magma Mephit
-- [ ] `magmin` — Magmin
-- [ ] `mammoth` — Mammoth
-- [ ] `manticore` — Manticore
-- [ ] `marilith` — Marilith
-- [ ] `mastiff` — Mastiff
-- [ ] `medusa` — Medusa
-- [ ] `merfolk-skirmisher` — Merfolk Skirmisher
-- [ ] `merrow` — Merrow
-- [ ] `mimic` — Mimic
-- [ ] `minotaur-of-baphomet` — Minotaur of Baphomet
-- [ ] `minotaur-skeleton` — Minotaur Skeleton
-- [ ] `mule` — Mule
-- [ ] `mummy` — Mummy
-- [ ] `mummy-lord` — Mummy Lord
-- [ ] `nalfeshnee` — Nalfeshnee
-- [ ] `night-hag` — Night Hag
-- [ ] `nightmare` — Nightmare
+- [x] `magma-mephit` — Magma Mephit → Méphite magmatique
+- [x] `magmin` — Magmin → Magmatique
+- [ ] `mammoth` — Mammoth → Mammouth
+- [x] `manticore` — Manticore
+- [x] `marilith` — Marilith
+- [ ] `mastiff` — Mastiff → Molosse
+- [x] `medusa` — Medusa → Méduse
+- [x] `merfolk-skirmisher` — Merfolk Skirmisher → Tirailleur thalasséen
+- [x] `merrow` — Merrow
+- [x] `mimic` — Mimic → Mimique
+- [x] `minotaur-of-baphomet` — Minotaur of Baphomet → Minotaure de Baphomet
+- [x] `minotaur-skeleton` — Minotaur Skeleton → Minotaure squelette
+- [x] `mule` — Mule
+- [x] `mummy` — Mummy → Momie
+- [x] `mummy-lord` — Mummy Lord → Momie auguste
+- [x] `nalfeshnee` — Nalfeshnee → Nalfeshnie
+- [x] `night-hag` — Night Hag → Guenaude nocturne
+- [x] `nightmare` — Nightmare → Horriflamme
 - [ ] `noble` — Noble
-- [ ] `ochre-jelly` — Ochre Jelly
-- [ ] `octopus` — Octopus
-- [ ] `ogre` — Ogre
-- [ ] `ogre-zombie` — Ogre Zombie
-- [ ] `oni` — Oni
-- [ ] `otyugh` — Otyugh
-- [ ] `owl` — Owl
-- [ ] `owlbear` — Owlbear
-- [ ] `panther` — Panther
-- [ ] `pegasus` — Pegasus
-- [ ] `phase-spider` — Phase Spider
+- [x] `ochre-jelly` — Ochre Jelly → Gelée ocre
+- [x] `octopus` — Octopus → Pieuvre
+- [x] `ogre` — Ogre
+- [x] `ogre-zombie` — Ogre Zombie → Ogre zombi
+- [x] `oni` — Oni
+- [x] `otyugh` — Otyugh
+- [x] `owl` — Owl → Chouette
+- [x] `owlbear` — Owlbear → Hibours
+- [x] `panther` — Panther → Panthère
+- [x] `pegasus` — Pegasus → Pégase
+- [ ] `phase-spider` — Phase Spider → Araignée de phase
 - [ ] `piranha` — Piranha
-- [ ] `pirate` — Pirate
-- [ ] `pirate-captain` — Pirate Captain
-- [ ] `pit-fiend` — Pit Fiend
-- [ ] `planetar` — Planetar
-- [ ] `plesiosaurus` — Plesiosaurus
-- [ ] `polar-bear` — Polar Bear
-- [ ] `pony` — Pony
-- [ ] `priest` — Priest
-- [ ] `priest-acolyte` — Priest Acolyte
-- [ ] `pseudodragon` — Pseudodragon
-- [ ] `pteranodon` — Pteranodon
-- [ ] `purple-worm` — Purple Worm
-- [ ] `quasit` — Quasit
-- [ ] `rakshasa` — Rakshasa
-- [ ] `rat` — Rat
-- [ ] `raven` — Raven
-- [ ] `red-dragon-wyrmling` — Red Dragon Wyrmling
-- [ ] `reef-shark` — Reef Shark
-- [ ] `remorhaz` — Remorhaz
-- [ ] `rhinoceros` — Rhinoceros
-- [ ] `riding-horse` — Riding Horse
-- [ ] `roc` — Roc
-- [ ] `roper` — Roper
-- [ ] `rust-monster` — Rust Monster
-- [ ] `saber-toothed-tiger` — Saber-Toothed Tiger
-- [ ] `sahuagin-warrior` — Sahuagin Warrior
-- [ ] `salamander` — Salamander
-- [ ] `satyr` — Satyr
-- [ ] `scorpion` — Scorpion
-- [ ] `scout` — Scout
-- [ ] `sea-hag` — Sea Hag
-- [ ] `seahorse` — Seahorse
-- [ ] `shadow` — Shadow
-- [ ] `shambling-mound` — Shambling Mound
-- [ ] `shield-guardian` — Shield Guardian
-- [ ] `shrieker-fungus` — Shrieker Fungus
-- [ ] `silver-dragon-wyrmling` — Silver Dragon Wyrmling
-- [ ] `skeleton` — Skeleton
-- [ ] `solar` — Solar
-- [ ] `specter` — Specter
-- [ ] `sphinx-of-lore` — Sphinx of Lore
-- [ ] `sphinx-of-valor` — Sphinx of Valor
-- [ ] `sphinx-of-wonder` — Sphinx of Wonder
-- [ ] `spider` — Spider
-- [ ] `spirit-naga` — Spirit Naga
-- [ ] `sprite` — Sprite
-- [ ] `spy` — Spy
-- [ ] `steam-mephit` — Steam Mephit
-- [ ] `stirge` — Stirge
-- [ ] `stone-giant` — Stone Giant
-- [ ] `stone-golem` — Stone Golem
-- [ ] `storm-giant` — Storm Giant
-- [ ] `succubus` — Succubus
-- [ ] `swarm-of-bats` — Swarm of Bats
-- [ ] `swarm-of-crawling-claws` — Swarm of Crawling Claws
-- [ ] `swarm-of-insects` — Swarm of Insects
-- [ ] `swarm-of-piranhas` — Swarm of Piranhas
-- [ ] `swarm-of-rats` — Swarm of Rats
-- [ ] `swarm-of-ravens` — Swarm of Ravens
-- [ ] `swarm-of-venomous-snakes` — Swarm of Venomous Snakes
-- [ ] `tarrasque` — Tarrasque
-- [ ] `tiger` — Tiger
-- [ ] `tough` — Tough
-- [ ] `tough-boss` — Tough Boss
-- [ ] `treant` — Treant
-- [ ] `triceratops` — Triceratops
-- [ ] `troll` — Troll
-- [ ] `troll-limb` — Troll Limb
-- [ ] `tyrannosaurus-rex` — Tyrannosaurus Rex
-- [ ] `unicorn` — Unicorn
-- [ ] `vampire` — Vampire
-- [ ] `vampire-familiar` — Vampire Familiar
-- [ ] `vampire-spawn` — Vampire Spawn
-- [ ] `venomous-snake` — Venomous Snake
-- [ ] `violet-fungus` — Violet Fungus
-- [ ] `vrock` — Vrock
-- [ ] `vulture` — Vulture
-- [ ] `warhorse` — Warhorse
-- [ ] `warhorse-skeleton` — Warhorse Skeleton
-- [ ] `warrior-infantry` — Warrior Infantry
-- [ ] `warrior-veteran` — Warrior Veteran
-- [ ] `water-elemental` — Water Elemental
-- [ ] `weasel` — Weasel
-- [ ] `werebear` — Werebear
-- [ ] `wereboar` — Wereboar
-- [ ] `wererat` — Wererat
-- [ ] `weretiger` — Weretiger
-- [ ] `werewolf` — Werewolf
-- [ ] `white-dragon-wyrmling` — White Dragon Wyrmling
-- [ ] `wight` — Wight
-- [ ] `will-o-wisp` — Will-o'-Wisp
-- [ ] `winter-wolf` — Winter Wolf
-- [ ] `wolf` — Wolf
+- [x] `pirate` — Pirate
+- [x] `pirate-captain` — Pirate Captain → Capitaine pirate
+- [x] `pit-fiend` — Pit Fiend → Diantrefosse
+- [x] `planetar` — Planetar → Planétar
+- [x] `plesiosaurus` — Plesiosaurus → Plésiosaure
+- [x] `polar-bear` — Polar Bear → Ours polaire
+- [x] `pony` — Pony → Poney
+- [ ] `priest` — Priest → Prêtre
+- [ ] `priest-acolyte` — Priest Acolyte → Acolyte
+- [x] `pseudodragon` — Pseudodragon
+- [x] `pteranodon` — Pteranodon → Ptéranodon
+- [x] `purple-worm` — Purple Worm → Ver pourpre
+- [x] `quasit` — Quasit
+- [x] `rakshasa` — Rakshasa
+- [x] `rat` — Rat
+- [x] `raven` — Raven → Corbeau
+- [x] `red-dragon-wyrmling` — Red Dragon Wyrmling → Dragonnet rouge
+- [ ] `reef-shark` — Reef Shark → Requin de récif
+- [x] `remorhaz` — Remorhaz
+- [x] `rhinoceros` — Rhinoceros → Rhinocéros
+- [x] `riding-horse` — Riding Horse → Cheval de selle
+- [x] `roc` — Roc → Rukh
+- [x] `roper` — Roper → Enlaceur
+- [x] `rust-monster` — Rust Monster → Oxydeur
+- [x] `saber-toothed-tiger` — Saber-Toothed Tiger → Tigre à dents de sabre
+- [x] `sahuagin-warrior` — Sahuagin Warrior → Combattant sahuagin
+- [x] `salamander` — Salamander → Salamandre
+- [x] `satyr` — Satyr → Satyre
+- [x] `scorpion` — Scorpion
+- [ ] `scout` — Scout → Éclaireur
+- [x] `sea-hag` — Sea Hag → Guenaude marine
+- [x] `seahorse` — Seahorse → Hippocampe
+- [x] `shadow` — Shadow → Ombre
+- [x] `shambling-mound` — Shambling Mound → Tertre errant
+- [x] `shield-guardian` — Shield Guardian → Garde animé
+- [x] `shrieker-fungus` — Shrieker Fungus → Criard
+- [x] `silver-dragon-wyrmling` — Silver Dragon Wyrmling → Dragonnet d'argent
+- [x] `skeleton` — Skeleton → Squelette
+- [x] `solar` — Solar
+- [x] `specter` — Specter → Spectre
+- [x] `sphinx-of-lore` — Sphinx of Lore → Sphinx érudit
+- [x] `sphinx-of-valor` — Sphinx of Valor → Sphinx valeureux
+- [x] `sphinx-of-wonder` — Sphinx of Wonder → Sphinx merveilleux
+- [x] `spider` — Spider → Araignée
+- [x] `spirit-naga` — Spirit Naga → Naga corrupteur
+- [x] `sprite` — Sprite → Esprit follet
+- [ ] `spy` — Spy → Espion
+- [x] `steam-mephit` — Steam Mephit → Méphite vaporeux
+- [x] `stirge` — Stirge → Strige
+- [x] `stone-giant` — Stone Giant → Géant des pierres
+- [x] `stone-golem` — Stone Golem → Golem de pierre
+- [x] `storm-giant` — Storm Giant → Géant des tempêtes
+- [x] `succubus` — Succubus → Succube
+- [x] `swarm-of-bats` — Swarm of Bats → Nuée de chauves-souris
+- [x] `swarm-of-crawling-claws` — Swarm of Crawling Claws → Nuée de sénestres
+- [x] `swarm-of-insects` — Swarm of Insects → Nuée d'insectes
+- [x] `swarm-of-piranhas` — Swarm of Piranhas → Nuée de piranhas
+- [x] `swarm-of-rats` — Swarm of Rats → Nuée de rats
+- [x] `swarm-of-ravens` — Swarm of Ravens → Nuée de corbeaux
+- [x] `swarm-of-venomous-snakes` — Swarm of Venomous Snakes → Nuée de serpents venimeux
+- [x] `tarrasque` — Tarrasque → Tarasque
+- [x] `tiger` — Tiger → Tigre
+- [ ] `tough` — Tough → Gros-bras
+- [x] `tough-boss` — Tough Boss → Chef gros-bras
+- [x] `treant` — Treant → Sylvanien
+- [x] `triceratops` — Triceratops → Tricératops
+- [x] `troll` — Troll
+- [x] `troll-limb` — Troll Limb → Abattis de troll
+- [x] `tyrannosaurus-rex` — Tyrannosaurus Rex → Tyrannosaure
+- [x] `unicorn` — Unicorn → Licorne
+- [x] `vampire` — Vampire
+- [x] `vampire-familiar` — Vampire Familiar → Familier de vampire
+- [x] `vampire-spawn` — Vampire Spawn → Vampirien
+- [x] `venomous-snake` — Venomous Snake → Serpent venimeux
+- [x] `violet-fungus` — Violet Fungus → Thallophyte violette
+- [x] `vrock` — Vrock
+- [x] `vulture` — Vulture → Vautour
+- [x] `warhorse` — Warhorse → Destrier
+- [x] `warhorse-skeleton` — Warhorse Skeleton → Destrier squelette
+- [ ] `warrior-infantry` — Warrior Infantry → Fantassin
+- [ ] `warrior-veteran` — Warrior Veteran → Vétéran
+- [x] `water-elemental` — Water Elemental → Élémentaire de l'eau
+- [x] `weasel` — Weasel → Belette
+- [x] `werebear` — Werebear → Ours-garou
+- [x] `wereboar` — Wereboar → Sanglier-garou
+- [x] `wererat` — Wererat → Rat-garou
+- [x] `weretiger` — Weretiger → Tigre-garou
+- [x] `werewolf` — Werewolf → Loup-garou
+- [x] `white-dragon-wyrmling` — White Dragon Wyrmling → Dragonnet blanc
+- [x] `wight` — Wight → Nécronte
+- [x] `will-o-wisp` — Will-o'-Wisp → Feu follet
+- [ ] `winter-wolf` — Winter Wolf → Loup arctique
+- [x] `wolf` — Wolf → Loup
 - [ ] `worg` — Worg
-- [ ] `wraith` — Wraith
-- [ ] `wyvern` — Wyvern
-- [ ] `xorn` — Xorn
-- [ ] `young-black-dragon` — Young Black Dragon
-- [ ] `young-blue-dragon` — Young Blue Dragon
-- [ ] `young-brass-dragon` — Young Brass Dragon
-- [ ] `young-bronze-dragon` — Young Bronze Dragon
-- [ ] `young-copper-dragon` — Young Copper Dragon
-- [ ] `young-gold-dragon` — Young Gold Dragon
-- [ ] `young-green-dragon` — Young Green Dragon
-- [ ] `young-red-dragon` — Young Red Dragon
-- [ ] `young-silver-dragon` — Young Silver Dragon
-- [ ] `young-white-dragon` — Young White Dragon
-- [ ] `zombie` — Zombie
+- [x] `wraith` — Wraith → Âme-en-peine
+- [x] `wyvern` — Wyvern → Vouivre
+- [x] `xorn` — Xorn
+- [x] `young-black-dragon` — Young Black Dragon → Jeune dragon noir
+- [x] `young-blue-dragon` — Young Blue Dragon → Jeune dragon bleu
+- [x] `young-brass-dragon` — Young Brass Dragon → Jeune dragon d'airain
+- [x] `young-bronze-dragon` — Young Bronze Dragon → Jeune dragon de bronze
+- [x] `young-copper-dragon` — Young Copper Dragon → Jeune dragon de cuivre
+- [x] `young-gold-dragon` — Young Gold Dragon → Jeune dragon d'or
+- [x] `young-green-dragon` — Young Green Dragon → Jeune dragon vert
+- [x] `young-red-dragon` — Young Red Dragon → Jeune dragon rouge
+- [x] `young-silver-dragon` — Young Silver Dragon → Jeune dragon d'argent
+- [x] `young-white-dragon` — Young White Dragon → Jeune dragon blanc
+- [x] `zombie` — Zombie → Zombi
 
 ## ⬜ glossary — 0/13 entradas
 

@@ -11,7 +11,7 @@ equipment, magic items and a rules glossary, plus the tools to add and verify la
 |---|---|
 | English (`en`) | source text of the SRD |
 | Spanish (`es`) | 100 %, 8,806 texts |
-| French (`fr`) | 11 %, 991 texts |
+| French (`fr`) | 44 %, 3,951 texts |
 <!-- idiomas:fin -->
 
 Adding a language is adding a folder: see below.

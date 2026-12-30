@@ -61,3 +61,46 @@ una errata. Los encontró una revisión de a pares (inglés y francés) y cada u
 | `wish.desc` | un maximum de vingt créatures | un maximum de vingt créatures et vous-même |
 | `glyph-of-warding.desc` | Si vous optez pour un objet, celui-ci doit rester | La surface ou l'objet doit rester |
 | `scrying.material` | un miroir en argent ou une vasque remplie d'eau bénite | un miroir ou une vasque remplie d'eau |
+| `sleet-storm.desc` | 6 m de diamètre | 6 m de rayon |
+
+## Criaturas
+
+Salen de `FIX` en `reference/pdf/fill_monsters_fr.py`.
+
+| Texto | El PDF dice | Acá dice |
+|---|---|---|
+| `sphinx-of-valor.actions.2.desc` | 90 m | 150 m |
+| `chain-devil.reactions.0.desc` | jusqu'à la fin de son tour suivant | jusqu'à la fin de son tour |
+| `cloaker.bonus_actions.1.desc` | démarre son tour sous | démarre ou termine son tour sous |
+| `cultist-fanatic.bonus_actions.0.name` | spirituelle 2/jour) | spirituelle (2/jour) |
+| `giant-ape.actions.0.desc` | une Sphère de 1,50 m centrée | une Sphère de 1,50 m de rayon centrée |
+| `giant-goat.actions.0.desc` | le chèvre | la chèvre |
+| `giant-scorpion.actions.1.desc` | deux de Pince | deux de Griffe |
+| `guardian-naga.actions.1.desc` | remplacer l'une de ces attaques | remplacer n'importe laquelle de ces attaques |
+| `kraken.actions.0.desc` | en un espace inoccupé qui n'est | en un espace qui n'est |
+| `lemure.special_abilities.0.desc` | du sortbénédiction | du sort bénédiction |
+| `marilith.reactions.0.desc` | touchée par jet d'attaque | touchée par un jet d'attaque |
+| `mummy.actions.0.desc` | le momie | la momie |
+| `mummy-lord.actions.1.desc` | le momie | la momie |
+| `mummy-lord.actions.4.desc` | le Sagesse | la Sagesse |
+| `otyugh.actions.0.desc` | de le cible | de la cible |
+| `remorhaz.bonus_actions.0.desc` | dans un espace situé dans un rayon de 1,50 m et | dans un espace situé dans un rayon de 1,50 m de lui et |
+| `shield-guardian.special_abilities.0.desc` | l'Artificiel ayant | le garde ayant |
+| `swarm-of-crawling-claws.actions.0.name` | Nuée de sénestres | Nuée de mains agrippeuses |
+| `swarm-of-insects.special_abilities.0.desc` | peut peut | peut |
+| `tarrasque.special_abilities.0.desc` | Si La | Si la |
+| `werewolf.actions.0.desc` | : La cible | : la cible |
+| `young-bronze-dragon.actions.3.desc` | repoussée du dragon sur 12 m | repoussée du dragon sur un maximum de 12 m |
+| `adult-bronze-dragon.actions.4.desc` | illusion mineure,  | (nada) |
+| `ancient-bronze-dragon.actions.4.desc` | illusion mineure,  | (nada) |
+| `harpy.actions.1.desc` | mais si elle doit traverser un terrain dangereux (comme une fosse de lave), elle peut réitérer le JS, même chose chaque fois | mais avant de traverser un terrain dangereux (comme de la lave ou une fosse), elle réitère le JS, de même que chaque fois |
+| `black-pudding.actions.0.desc` | un malus cumulatif de | un malus de |
+| `gray-ooze.actions.0.desc` | un malus cumulatif de | un malus de |
+| `clay-golem.special_abilities.2.desc` | ne peut pas être métamorphosé | ne peut pas se métamorphoser |
+| `flesh-golem.special_abilities.2.desc` | ne peut pas être métamorphosé | ne peut pas se métamorphoser |
+| `iron-golem.special_abilities.1.desc` | ne peut pas être métamorphosé | ne peut pas se métamorphoser |
+| `stone-golem.special_abilities.0.desc` | ne peut pas être métamorphosé | ne peut pas se métamorphoser |
+| `imp.actions.0.desc` | sans composante matérielle | sans composantes de sort |
+| `quasit.actions.0.desc` | sans composante matérielle | sans composantes de sort |
+| `sprite.actions.2.desc` | sans composante matérielle | sans composantes de sort |
+| `cloaker.bonus_actions.1.desc` | sans composantes matérielles | sans composantes de sort |

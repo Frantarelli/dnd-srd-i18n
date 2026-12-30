@@ -13,7 +13,7 @@
 
 - English (`en`): source text
 - Spanish (`es`, Español): 100 % complete, 8,806 texts
-- French (`fr`, Français): 11 % complete, 991 texts
+- French (`fr`, Français): 44 % complete, 3,951 texts
 
 New languages are added as a new `data/<code>/` folder with the same keys. The current list is always in [languages.json](https://frantarelli.github.io/dnd-srd-i18n/data/languages.json).
 
@@ -29,6 +29,7 @@ Flat JSON files, `key → text`, with the same keys in every language (for examp
 - [Spanish: magic items](https://frantarelli.github.io/dnd-srd-i18n/data/es/magicitems.json)
 - [Spanish: rules glossary](https://frantarelli.github.io/dnd-srd-i18n/data/es/glossary.json)
 - [French: spells](https://frantarelli.github.io/dnd-srd-i18n/data/fr/spells.json)
+- [French: creatures](https://frantarelli.github.io/dnd-srd-i18n/data/fr/monsters.json)
 
 ## Docs
 

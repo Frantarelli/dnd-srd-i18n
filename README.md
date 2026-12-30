@@ -14,7 +14,7 @@ sumar y verificar idiomas con ayuda de IA.
 |---|---|
 | Inglés (`en`) | texto original del SRD |
 | Español (`es`) | 100 %, 8.806 textos |
-| Francés (`fr`) | 11 %, 991 textos |
+| Francés (`fr`) | 44 %, 3.951 textos |
 <!-- idiomas:fin -->
 
 Para sumar un idioma, ver [`docs/MANUAL.md`](docs/MANUAL.md).

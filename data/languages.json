@@ -41,9 +41,9 @@
     },
     "fr": {
       "name": "Français",
-      "translated": 991,
+      "translated": 3951,
       "total": 8806,
-      "coverage": 0.113,
+      "coverage": 0.449,
       "complete": false,
       "catalogs": {
         "origin": {
@@ -67,7 +67,7 @@
           "total": 1533
         },
         "monsters": {
-          "translated": 0,
+          "translated": 2960,
           "total": 3006
         },
         "glossary": {

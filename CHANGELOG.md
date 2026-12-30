@@ -7,7 +7,7 @@ un idioma nuevo, menor; una corrección de texto, parche.
 ## [Sin publicar]
 
 ### Agregado
-- **Francés, primer catálogo: los 339 conjuros** (991 textos), extraídos del SRD 5.2.1 oficial en francés, no traducidos. Los
+- **Francés: los 339 conjuros y 330 criaturas**, extraídos del SRD 5.2.1 oficial en francés, no traducidos. Los
   demás catálogos están vacíos. Cuatro erratas del PDF se corrigieron y figuran en `tools/langs/fr/guia.md`.
 - `official` en el glosario de un idioma: la cifra que su texto oficial no repite, clave por clave, para que el validador la acepte.
 - `tools/reference/pdf/`: los programas que extraen los conjuros de un PDF oficial y los comparan con el inglés.

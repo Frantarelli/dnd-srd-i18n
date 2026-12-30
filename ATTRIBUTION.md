@@ -39,7 +39,15 @@ In English:
   imperiales convertidas a métricas. **No** son una versión oficial ni están avaladas por
   Wizards of the Coast.
 - El SRD 5.2.1 oficial en español, francés, alemán e italiano (también CC-BY-4.0) se usa como
-  **referencia terminológica**, no se copia.
+  **referencia terminológica** para el español, no se copia. La excepción es el **francés** (`data/fr/`, en preparación y sin
+  publicar): sus textos salen del PDF oficial en francés, con las correcciones de `tools/langs/fr/correcciones.md`.
+
+## Proyectos que usamos como referencia
+
+- [**Compendio SRD 2024**](https://github.com/Ismaelbase/compendio-srd), de Ismael Sevilla: el SRD 5.2.1 en español, inglés,
+  francés, alemán e italiano, para Obsidian. Comparamos nuestros textos con los suyos para encontrar errores de extracción y
+  erratas. Las diferencias se resuelven contra los PDF oficiales: la fuente de los textos sigue siendo el SRD y no se copian los
+  suyos. Su código es MIT y los textos del SRD que incluye, CC-BY-4.0 de Wizards of the Coast.
 
 ## Lo que no se puede hacer
 

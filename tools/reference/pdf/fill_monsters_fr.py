@@ -4,6 +4,8 @@ import json, os, re, sys
 W = os.environ.get('SRD_WORK', '.')
 A = {m['name']: m for m in json.load(open(f'{W}/EN.monsters.json'))}; B = {m['name']: m for m in json.load(open(f'{W}/FR.monsters.json'))}
 al = json.load(open(f'{W}/FR.mon-align.json')); EN = json.load(open('data/en/monsters.json'))
+VOC = set(re.findall(r'[^\W_]+', ' '.join(t for m in B.values() for e in m['e'] for t in e['p']).lower()))
+def glue(m): return m[1] + m[2] if (m[1] + m[2]).lower() in VOC | {'contresort', 'étourdissant', 'déguisement', 'réparation'} else m[0]
 n = lambda s: re.sub(r'[^a-z0-9]', '', re.sub(r'\(.*?\)', '', s.lower()))
 slug = {n(v): k[:-5] for k, v in EN.items() if k.count('.') == 1 and k.endswith('.name')}
 def fr(t):
@@ -41,8 +43,45 @@ for a, ka, b, kb, *_ in al['ent']:
     elif '\n' in e or '*' in e: rep.append(('forma', k, e[:300], t[:400])); t = fr(t)
     else: t = fr(t)
     out[k[:-4] + 'desc'] = t
-# Erratas del PDF
-out['sphinx-of-valor.actions.2.desc'] = out['sphinx-of-valor.actions.2.desc'].replace('90 m', '150 m')  # el tercer rugido: 500 pies en inglés
+# Restos de composición: punto suelto del nombre, espacios que faltan
+for k, v in out.items():
+    v = re.sub(r'^[.\s]+', '', v); v = re.sub(r'([a-zé])\.(Échec|Touché)', r'\1. \2', v); v = re.sub(r'(\d) ([+-])(\d\))', r'\1 \2 \3', v)
+    v = re.sub(r'([^\W_\d]+)- ([^\W_\d]+)', glue, v)
+    out[k] = re.sub(r'([a-zé)]),([a-zé])', r'\1, \2', v)
+# Erratas del PDF y reglas que dicen otra cosa que el inglés, comprobadas una por una
+FIX = [
+ ('sphinx-of-valor.actions.2.desc', '90 m', '150 m'),
+ ('chain-devil.reactions.0.desc', "jusqu'à la fin de son tour suivant", "jusqu'à la fin de son tour"),
+ ('cloaker.bonus_actions.1.desc', 'démarre son tour sous', 'démarre ou termine son tour sous'),
+ ('cultist-fanatic.bonus_actions.0.name', 'spirituelle 2/jour)', 'spirituelle (2/jour)'),
+ ('giant-ape.actions.0.desc', 'une Sphère de 1,50 m centrée', 'une Sphère de 1,50 m de rayon centrée'),
+ ('giant-goat.actions.0.desc', 'le chèvre', 'la chèvre'),
+ ('giant-scorpion.actions.1.desc', 'deux de Pince', 'deux de Griffe'),
+ ('guardian-naga.actions.1.desc', "remplacer l'une de ces attaques", "remplacer n'importe laquelle de ces attaques"),
+ ('kraken.actions.0.desc', "en un espace inoccupé qui n'est", "en un espace qui n'est"),
+ ('lemure.special_abilities.0.desc', 'du sortbénédiction', 'du sort bénédiction'),
+ ('marilith.reactions.0.desc', "touchée par jet d'attaque", "touchée par un jet d'attaque"),
+ ('mummy.actions.0.desc', 'le momie', 'la momie'), ('mummy-lord.actions.1.desc', 'le momie', 'la momie'),
+ ('mummy-lord.actions.4.desc', 'le Sagesse', 'la Sagesse'),
+ ('otyugh.actions.0.desc', 'de le cible', 'de la cible'),
+ ('remorhaz.bonus_actions.0.desc', 'dans un espace situé dans un rayon de 1,50 m et', 'dans un espace situé dans un rayon de 1,50 m de lui et'),
+ ('shield-guardian.special_abilities.0.desc', "l'Artificiel ayant", 'le garde ayant'),
+ ('swarm-of-crawling-claws.actions.0.name', 'Nuée de sénestres', 'Nuée de mains agrippeuses'),
+ ('swarm-of-insects.special_abilities.0.desc', 'peut peut', 'peut'),
+ ('tarrasque.special_abilities.0.desc', 'Si La', 'Si la'),
+ ('werewolf.actions.0.desc', ': La cible', ': la cible'),
+ ('young-bronze-dragon.actions.3.desc', 'repoussée du dragon sur 12 m', "repoussée du dragon sur un maximum de 12 m"),
+ ('adult-bronze-dragon.actions.4.desc', 'illusion mineure, ', ''), ('ancient-bronze-dragon.actions.4.desc', 'illusion mineure, ', ''),
+ ('harpy.actions.1.desc', "mais si elle doit traverser un terrain dangereux (comme une fosse de lave), elle peut réitérer le JS, même chose chaque fois", "mais avant de traverser un terrain dangereux (comme de la lave ou une fosse), elle réitère le JS, de même que chaque fois"),
+ ('black-pudding.actions.0.desc', 'un malus cumulatif de', 'un malus de'), ('gray-ooze.actions.0.desc', 'un malus cumulatif de', 'un malus de'),
+]
+FIX += [(k + '.desc', 'ne peut pas être métamorphosé', 'ne peut pas se métamorphoser') for k in ('clay-golem.special_abilities.2', 'flesh-golem.special_abilities.2', 'iron-golem.special_abilities.1', 'stone-golem.special_abilities.0')]
+FIX += [(k + '.desc', a, 'sans composantes de sort') for k, a in (('imp.actions.0', 'sans composante matérielle'), ('quasit.actions.0', 'sans composante matérielle'), ('sprite.actions.2', 'sans composante matérielle'), ('cloaker.bonus_actions.1', 'sans composantes matérielles'))]
+for k, a, b in FIX:
+    x = out[k].replace('\u00a0', ' '); 
+    if a not in x: print('NO ESTÁ', k, a, '|', x[:300]); continue
+    i = x.index(a); out[k] = out[k][:i] + b + out[k][i + len(a):]
+json.dump([(k, a, b) for k, a, b in FIX], open(W + '/FR.mon-fix.json', 'w'), ensure_ascii=False)
 json.dump({k: out[k] for k in EN if k in out}, open(sys.argv[1], 'w'), ensure_ascii=False, indent=2)
 miss = [k for k in EN if k not in out and not k.endswith('.summary')]
 print(len(out), 'textos; faltan', len(miss), [k for k in miss if not re.match(r'^[^.]+\.desc$', k)])

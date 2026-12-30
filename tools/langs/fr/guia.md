@@ -51,3 +51,13 @@ clave y la cifra exactas.
 
 Weapon Mastery, Ghast, Wight, Boon y Epic Boon quedan sin término en `glossary.json` hasta llegar a sus catálogos: se toman
 del PDF al extraerlos.
+
+## Acierto por archivo
+
+Porcentaje de textos sin errores frente al PDF y al inglés. Un idioma no se publica hasta que cada archivo pase el 95 %. El
+revisor recibe errores sembrados a propósito, para saber cuántos se le escapan.
+
+| Archivo | Textos | Antes de corregir | Sembrados que encontró | Falta |
+|---|---|---|---|---|
+| Conjuros | 991 | 95 % | 19 de 20 | nada |
+| Criaturas | 2960 | 98 % | 20 de 20 | 45 descripciones y la Mosca gigante, que el PDF no trae |

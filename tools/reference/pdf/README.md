@@ -16,3 +16,11 @@ python fill_fr.py         # fr-spells.json, listo para `validate` y `merge`
 
 Para otro idioma: sus palabras en las tablas del principio de `extract.py` y `pdfspells.py`, y su propio par
 `tables_` / `fill_`.
+
+## Criaturas
+
+```bash
+python monsters.py EN && python monsters.py FR   # fichas y entradas, por tipografía
+python align_monsters.py FR                       # empareja por números y por nombres ya vistos
+python fill_monsters_fr.py ../../../data/fr/monsters.json
+```
