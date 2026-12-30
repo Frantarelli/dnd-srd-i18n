@@ -201,6 +201,9 @@ export function checkEntry(key, en, tr, glossary) {
   const enNums = countBy(numbersOf(en, 'en', profile));
   const trNums = countBy(numbersOf(tr, 'tr', profile));
   const missing = [];
+  // Cuando el texto es el oficial del idioma y dice lo mismo sin repetir la cifra («reducido a la
+  // cuarta parte» por «4 pies por cada 1»), la excepción queda escrita a mano en `official`.
+  const official = new Set(glossary.official?.[key] ?? []);
   // Menos de 1 m se escribe en centímetros: 1 pie = 0,3 m = 30 cm, 0,5 pie = 15 cm.
   const asCm = (n) => String(Math.round(Number(n) * 100));
   // Una conversión con decimales se acepta redondeada ("0,625" ↔ "0,6", "1,25" ↔ "1,3"):
@@ -214,6 +217,7 @@ export function checkEntry(key, en, tr, glossary) {
     if ((trNums.get(n) ?? 0) >= c) continue;
     if (/^0\.\d+$/.test(n) && (trNums.get(asCm(n)) ?? 0) >= c) continue;
     if (near(n, trNums)) continue;
+    if (official.has(n)) continue;
     missing.push(n);
   }
   if (missing.length) errors.push(`números/dados que faltan o cambiaron: ${missing.join(', ')}`);
@@ -294,6 +298,7 @@ export function checkEntry(key, en, tr, glossary) {
     const targets = targetsOf(rule);
     if (!targets.length) continue;
     if (!new RegExp(rule.en, rule.flags ?? '').test(en)) continue;
+    if (official.has(rule.label)) continue;
     if (!targets.some((p) => new RegExp(p, 'iu').test(tr))) {
       const msg = `glosario: «${rule.label ?? rule.en}» debe traducirse como ${targets.join(' | ')}`;
       (rule.severity === 'error' ? errors : warnings).push(msg);

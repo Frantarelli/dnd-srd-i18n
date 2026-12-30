@@ -4,8 +4,8 @@
   "languages": {
     "es": {
       "name": "Español",
-      "translated": 8803,
-      "total": 8803,
+      "translated": 8806,
+      "total": 8806,
       "coverage": 1,
       "complete": true,
       "catalogs": {
@@ -14,8 +14,8 @@
           "total": 221
         },
         "spells": {
-          "translated": 988,
-          "total": 988
+          "translated": 991,
+          "total": 991
         },
         "classes": {
           "translated": 641,
@@ -35,6 +35,43 @@
         },
         "glossary": {
           "translated": 482,
+          "total": 482
+        }
+      }
+    },
+    "fr": {
+      "name": "Français",
+      "translated": 991,
+      "total": 8806,
+      "coverage": 0.113,
+      "complete": false,
+      "catalogs": {
+        "origin": {
+          "translated": 0,
+          "total": 221
+        },
+        "spells": {
+          "translated": 991,
+          "total": 991
+        },
+        "classes": {
+          "translated": 0,
+          "total": 641
+        },
+        "items": {
+          "translated": 0,
+          "total": 1932
+        },
+        "magicitems": {
+          "translated": 0,
+          "total": 1533
+        },
+        "monsters": {
+          "translated": 0,
+          "total": 3006
+        },
+        "glossary": {
+          "translated": 0,
           "total": 482
         }
       }

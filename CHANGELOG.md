@@ -7,7 +7,19 @@ un idioma nuevo, menor; una corrección de texto, parche.
 ## [Sin publicar]
 
 ### Agregado
+- **Francés, primer catálogo: los 339 conjuros** (991 textos), extraídos del SRD 5.2.1 oficial en francés, no traducidos. Los
+  demás catálogos están vacíos. Cuatro erratas del PDF se corrigieron y figuran en `tools/langs/fr/guia.md`.
+- `official` en el glosario de un idioma: la cifra que su texto oficial no repite, clave por clave, para que el validador la acepte.
+- `tools/reference/pdf/`: los programas que extraen los conjuros de un PDF oficial y los comparan con el inglés.
 - El paquete está en npm: `npm install dnd-srd-i18n`. Cada versión publicada en GitHub se sube sola, sin claves guardadas.
+
+### Corregido
+- **15 conjuros con texto faltante**, en inglés y español, frente al PDF oficial: Conjurar celestial (las dos luces), Susurros
+  discordantes y Relámpago en cadena (mejora por nivel), Salto (material), Campo antimagia, Orden imperiosa (Acercarse),
+  Disipar el bien y el mal (los dos finales), Consagrar (Resistencia), Abrir, Rayo de luna, Teletransporte, y los perfiles de
+  criatura de Animar objetos, Hallar corcel, Insecto gigante e Invocar dragón. Tsunami traía un encabezado pegado, y Guardas y
+  guardias, dos viñetas en un renglón.
+- La página web ya no enlaza catálogos vacíos de un idioma a medio hacer.
 
 ### Cambiado
 - Los flujos usan `actions/checkout` 7.0.1 y `actions/setup-node` 7.2.0.
