@@ -1,6 +1,6 @@
 {
   "name": "dnd-srd-i18n",
-  "version": "0.14.0",
+  "version": "0.13.1",
   "description": "D&D SRD 5.2.1 (2024 rules) translations as plain JSON, one folder per language: Spanish and more to come. Traducción del SRD de D&D al español.",
   "keywords": [
     "dnd",

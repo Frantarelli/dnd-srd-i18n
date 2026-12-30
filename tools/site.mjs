@@ -148,7 +148,7 @@ function dataset(ui) {
     isBasedOn: 'https://www.dndbeyond.com/srd',
     keywords: json('package.json').keywords,
     distribution: Object.keys(languages).flatMap((l) =>
-      catalogsOf(l).map((c) => ({
+      CATALOGS.map((c) => ({
         '@type': 'DataDownload',
         name: `${l}/${c}.json`,
         encodingFormat: 'application/json',
@@ -157,9 +157,6 @@ function dataset(ui) {
     ),
   };
 }
-
-/** Los catálogos que un idioma ya tiene: uno a medias no enlaza páginas vacías. */
-const catalogsOf = (lang) => CATALOGS.filter((c) => languages[lang].catalogs[c].translated > 0);
 
 /** Todos los archivos del sitio: ruta → contenido. */
 export function build() {
@@ -186,13 +183,13 @@ ${shown
     const name = languageName(l, ui);
     return `<h2>${esc(t.browse)}${shown.length > 1 || lang === 'en' ? ` · ${esc(name)}` : ''}</h2>
 <p>${esc(fill(t.browseLead, { language: name }))}</p>
-<ul class="cards">${catalogsOf(l).map((c) => `<li><a href="${lang === 'en' ? `${l}/` : ''}${c}/">${esc(t.catalogs[c])}<span>${esc(fill(t.entries, { n: number(entriesOf(c, l).length, ui) }))}</span></a></li>`).join('')}</ul>`;
+<ul class="cards">${CATALOGS.map((c) => `<li><a href="${lang === 'en' ? `${l}/` : ''}${c}/">${esc(t.catalogs[c])}<span>${esc(fill(t.entries, { n: number(entriesOf(c, l).length, ui) }))}</span></a></li>`).join('')}</ul>`;
   })
   .join('\n')}
 <h2>${esc(t.use)}</h2>
 <p>${esc(t.useNpm)}</p>
 <pre><code>npm install dnd-srd-i18n</code></pre>
-<p>${esc(t.useFile)} <a href="${REPO}/releases/latest">ZIP</a> · ${catalogsOf(lang === 'en' ? codes[0] : lang).map((c) => `<a href="${up}data/${lang === 'en' ? codes[0] : lang}/${c}.json">${c}.json</a>`).join(' · ')}</p>
+<p>${esc(t.useFile)} <a href="${REPO}/releases/latest">ZIP</a> · ${CATALOGS.map((c) => `<a href="${up}data/${lang === 'en' ? codes[0] : lang}/${c}.json">${c}.json</a>`).join(' · ')}</p>
 <h3>${esc(t.example)}</h3>
 <pre><code>${esc(`data/en/spells.json\n{ "fireball.name": "${json('data/en/spells.json')['fireball.name']}" }\n\ndata/${lang === 'en' ? codes[0] : lang}/spells.json\n{ "fireball.name": "${sample['fireball.name'] ?? ''}" }`)}</code></pre>
 <h2>${esc(t.questions)}</h2>
@@ -210,7 +207,7 @@ ${t.faq.map(([q, a]) => `<h3>${esc(q)}</h3>\n<p>${esc(fill(a, vars))}</p>`).join
       ld: dataset(ui),
     });
     if (lang === 'en') continue;
-    for (const c of catalogsOf(lang)) {
+    for (const c of CATALOGS) {
       const entries = entriesOf(c, lang);
       if (!entries.length) continue;
       const name = languageName(lang, ui);
@@ -271,7 +268,7 @@ New languages are added as a new \`data/<code>/\` folder with the same keys. The
 
 Flat JSON files, \`key → text\`, with the same keys in every language (for example \`fireball.name\`, \`fireball.desc\`, \`fireball.summary\`).
 
-${codes.map((l) => catalogsOf(l).map((c) => `- [${languageName(l, 'en')}: ${en.catalogs[c].toLowerCase()}](${SITE}data/${l}/${c}.json)`).join('\n')).join('\n')}
+${codes.map((l) => CATALOGS.map((c) => `- [${languageName(l, 'en')}: ${en.catalogs[c].toLowerCase()}](${SITE}data/${l}/${c}.json)`).join('\n')).join('\n')}
 
 ## Docs
 

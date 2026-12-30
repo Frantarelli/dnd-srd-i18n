@@ -1,10 +1,10 @@
 # dnd-srd-i18n
 
-> Open translations of the D&D System Reference Document 5.2.1 (2024 rules) as plain JSON files, one folder per language. Available now: English, Spanish, and French. Free to use with attribution (CC-BY-4.0).
+> Open translations of the D&D System Reference Document 5.2.1 (2024 rules) as plain JSON files, one folder per language. Available now: English and Spanish. Free to use with attribution (CC-BY-4.0).
 
 - Repository: https://github.com/Frantarelli/dnd-srd-i18n
 - Website: https://frantarelli.github.io/dnd-srd-i18n/
-- Current version: 0.14.0
+- Current version: 0.13.1
 - Rules: System Reference Document 5.2.1 (D&D 2024 rules, "5.5e"). It does not include SRD 5.1 or content from commercial books.
 - License: CC-BY-4.0 for the texts, MIT for the tools. Attribution is required.
 - Status: unofficial. Spanish was translated and reviewed with AI help against the official Spanish SRD; no full human review yet.
@@ -13,7 +13,6 @@
 
 - English (`en`): source text
 - Spanish (`es`, Español): 100 % complete, 8,806 texts
-- French (`fr`, Français): 11 % complete, 991 texts
 
 New languages are added as a new `data/<code>/` folder with the same keys. The current list is always in [languages.json](https://frantarelli.github.io/dnd-srd-i18n/data/languages.json).
 
@@ -28,7 +27,6 @@ Flat JSON files, `key → text`, with the same keys in every language (for examp
 - [Spanish: equipment](https://frantarelli.github.io/dnd-srd-i18n/data/es/items.json)
 - [Spanish: magic items](https://frantarelli.github.io/dnd-srd-i18n/data/es/magicitems.json)
 - [Spanish: rules glossary](https://frantarelli.github.io/dnd-srd-i18n/data/es/glossary.json)
-- [French: spells](https://frantarelli.github.io/dnd-srd-i18n/data/fr/spells.json)
 
 ## Docs
 
@@ -40,4 +38,4 @@ Flat JSON files, `key → text`, with the same keys in every language (for examp
 
 ## En español
 
-El System Reference Document 5.2.1 de D&D (reglas 2024) traducido, en archivos JSON separados por idioma. Disponible hoy: inglés, español y francés. Uso libre con atribución (CC-BY-4.0).
+El System Reference Document 5.2.1 de D&D (reglas 2024) traducido, en archivos JSON separados por idioma. Disponible hoy: inglés y español. Uso libre con atribución (CC-BY-4.0).

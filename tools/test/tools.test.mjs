@@ -56,13 +56,6 @@ test('portugués: miles con punto y registro prohibido', () => {
   assert.match(checkEntry('x.desc', 'You and your allies.', 'Vocês e seus aliados.', pt).errors.join(), /você/);
 });
 
-test('`official` acepta la cifra que el texto oficial no repite, y solo esa clave y esa cifra', () => {
-  const g = { ...ru, official: { 'x.desc': ['9'] } };
-  assert.deepEqual(checkEntry('x.desc', 'Within 30 feet, roll 2d6.', 'Бросьте 2d6.', g).errors, []);
-  assert.match(checkEntry('x.desc', 'Within 30 feet, roll 2d6.', 'Бросьте.', g).errors.join(), /2d6/);
-  assert.match(checkEntry('y.desc', 'Within 30 feet, roll 2d6.', 'Бросьте 2d6.', g).errors.join(), /faltan/);
-});
-
 test('erratas del SRD en inglés no obligan a falsear la traducción', () => {
   const es = { profile: { numbers: { decimal: ',', group: [] }, imperialWords: 'pies?|millas?', currency: {}, forbidden: [], styleWarnings: [], nameCase: 'none', englishThousandsIsError: false }, rules: [] };
   // "10-footsquare" es una errata del inglés: se lee como 10 pies = 3 m

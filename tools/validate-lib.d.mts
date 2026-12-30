@@ -30,8 +30,6 @@ export interface Glossary {
   }[];
   /** Nombre del hechizo en inglés (minúscula) → nombre en el idioma. */
   spells?: Record<string, string>;
-  /** Clave → cifras o reglas que el texto oficial del idioma no repite (revisado a mano). */
-  official?: Record<string, string[]>;
 }
 
 export const NEUTRAL_PROFILE: Profile;

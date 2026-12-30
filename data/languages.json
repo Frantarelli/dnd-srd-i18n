@@ -38,43 +38,6 @@
           "total": 482
         }
       }
-    },
-    "fr": {
-      "name": "Français",
-      "translated": 991,
-      "total": 8806,
-      "coverage": 0.113,
-      "complete": false,
-      "catalogs": {
-        "origin": {
-          "translated": 0,
-          "total": 221
-        },
-        "spells": {
-          "translated": 991,
-          "total": 991
-        },
-        "classes": {
-          "translated": 0,
-          "total": 641
-        },
-        "items": {
-          "translated": 0,
-          "total": 1932
-        },
-        "magicitems": {
-          "translated": 0,
-          "total": 1533
-        },
-        "monsters": {
-          "translated": 0,
-          "total": 3006
-        },
-        "glossary": {
-          "translated": 0,
-          "total": 482
-        }
-      }
     }
   }
 }
