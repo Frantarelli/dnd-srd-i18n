@@ -7,8 +7,8 @@ Lo que protege a las aplicaciones que lo usan:
   principal): solo traducciones, sin HTML, scripts, enlaces ajenos, plantillas ni caracteres
   invisibles de dirección. Detalle en el [README](README.md#contribuir).
 - `main` exige que pasen `validate` y `guard`, y la aprobación del mantenedor.
-- Claude revisa el contenido de los *pull requests* (`tools/review-pr.mjs`, control `revision-claude`). Lo lee como datos,
-  sin ejecutar nada. Los que vienen de un *fork* no reciben la clave: los pide a mano el mantenedor.
+- Antes de cada *merge*, Claude revisa el contenido del *pull request* (`tools/review-pr.mjs`, control `revision-claude`).
+  Lo lee como datos, sin ejecutar nada, con el código y las reglas de la rama principal. Lo pide el mantenedor: no corre solo.
 - Las etiquetas de versión (`v*`) están protegidas contra borrado y reescritura: una versión
   publicada no cambia nunca. Fijá siempre la etiqueta.
 - Las acciones de GitHub están fijadas por commit y se actualizan con Dependabot.

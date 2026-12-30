@@ -40,6 +40,7 @@
   "files": [
     "data",
     "tools/*.mjs",
+    "!tools/review-pr.mjs",
     "tools/*.d.mts",
     "tools/langs",
     "tools/site",
@@ -56,6 +57,7 @@
     "snapshot": "node tools/cli.mjs snapshot",
     "stale": "node tools/cli.mjs stale",
     "test": "node --test tools/test",
+    "review": "node tools/review-pr.mjs request",
     "guard": "node tools/guard.mjs --base origin/main --head HEAD",
     "summary-check": "node tools/cli.mjs summary-check",
     "docs": "node tools/site.mjs --docs",
