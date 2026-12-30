@@ -4,7 +4,7 @@
 
 - Repository: https://github.com/Frantarelli/dnd-srd-i18n
 - Website: https://frantarelli.github.io/dnd-srd-i18n/
-- Current version: 0.13.0
+- Current version: 0.14.0
 - Rules: System Reference Document 5.2.1 (D&D 2024 rules, "5.5e"). It does not include SRD 5.1 or content from commercial books.
 - License: CC-BY-4.0 for the texts, MIT for the tools. Attribution is required.
 - Status: unofficial. Spanish was translated and reviewed with AI help against the official Spanish SRD; no full human review yet.

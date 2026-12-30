@@ -6,6 +6,8 @@ un idioma nuevo, menor; una corrección de texto, parche.
 
 ## [Sin publicar]
 
+## [0.14.0] — 2026-12-30
+
 ### Agregado
 - **Francés, primer catálogo: los 339 conjuros** (991 textos), extraídos del SRD 5.2.1 oficial en francés, no traducidos. Los
   demás catálogos están vacíos. Cuatro erratas del PDF se corrigieron y figuran en `tools/langs/fr/guia.md`.
@@ -19,6 +21,8 @@ un idioma nuevo, menor; una corrección de texto, parche.
   Disipar el bien y el mal (los dos finales), Consagrar (Resistencia), Abrir, Rayo de luna, Teletransporte, y los perfiles de
   criatura de Animar objetos, Hallar corcel, Insecto gigante e Invocar dragón. Tsunami traía un encabezado pegado, y Guardas y
   guardias, dos viñetas en un renglón.
+- **Pudin negro**: su reacción se llamaba «Parada» («Parry» en inglés); es «Dividirse» («Split»).
+- **Cubo gelatinoso**: Absorber decía «cuyo espacio entre el cubo»; dice «en cuyo espacio entre el cubo».
 - La página web ya no enlaza catálogos vacíos de un idioma a medio hacer.
 
 ### Cambiado

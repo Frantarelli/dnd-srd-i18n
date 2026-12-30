@@ -732,7 +732,7 @@
   "black-pudding.actions.0.name": "Dissolving Pseudopod",
   "black-pudding.actions.0.desc": "Melee Attack Roll: +5, reach 10 ft. 17 (4d6 + 3) Acid damage. Nonmagical armor worn by the target takes a -1 penalty to the AC it offers. The armor is destroyed if the penalty reduces its AC to 10. The penalty can be removed by casting the Mending spell on the armor.",
   "black-pudding.actions.0.summary": "Melee +5, reach 10 ft.: 4d6 + 3 Acid damage; nonmagical armor takes a -1 AC penalty, destroyed if AC reaches 10.",
-  "black-pudding.reactions.0.name": "Parry",
+  "black-pudding.reactions.0.name": "Split",
   "black-pudding.reactions.0.desc": "_Trigger:_ While the pudding is Large or Medium and has 10+ Hit Points, it becomes Bloodied or is subjected to Lightning or Slashing damage. _Response:_ The pudding splits into two new Black Puddings. Each new pudding is one size smaller than the original pudding and acts on its Initiative. The original pudding’s Hit Points are divided evenly between the new puddings (round down).",
   "black-pudding.reactions.0.summary": "When Large/Medium, 10+ HP, Bloodied, or takes Lightning/Slashing damage: the pudding splits into two smaller puddings, sharing HP.",
   "blink-dog.name": "Blink Dog",
