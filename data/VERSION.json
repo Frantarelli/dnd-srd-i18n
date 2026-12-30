@@ -1,5 +1,5 @@
 {
-  "dataVersion": "0.14.0",
+  "dataVersion": "0.13.1",
   "srd": "5.2.1",
   "ruleset": "2024",
   "sourceEnglish": "Open5e API v2, documento srd-2024 (SRD 5.2.1), con correcciones puntuales contra el PDF oficial (ver CHANGELOG.md) y las claves .summary (resúmenes de tarjeta adaptados, ver ATTRIBUTION.md)",
