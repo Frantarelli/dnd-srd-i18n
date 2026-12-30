@@ -130,7 +130,7 @@
       "hash": "3f0cb6d5eb"
     },
     "command.summary": {
-      "hash": "01f0a77f69"
+      "hash": "c6a5a061be"
     },
     "create-or-destroy-water.summary": {
       "hash": "47ecdb7ab4"
@@ -316,7 +316,7 @@
       "hash": "93e6d8b723"
     },
     "knock.summary": {
-      "hash": "6b15e64348"
+      "hash": "1f11d75789"
     },
     "levitate.summary": {
       "hash": "546ce8cdc0"
@@ -337,7 +337,7 @@
       "hash": "a54bf76bde"
     },
     "moonbeam.summary": {
-      "hash": "bb1778cf44"
+      "hash": "be27503482"
     },
     "pass-without-trace.summary": {
       "hash": "71bc2c6f1e"
@@ -649,7 +649,7 @@
       "hash": "6066571dd5"
     },
     "dispel-evil-and-good.summary": {
-      "hash": "96469b1395"
+      "hash": "dd55fcfaab"
     },
     "dominate-person.summary": {
       "hash": "53970a3e79"
@@ -667,7 +667,7 @@
       "hash": "3ddffee6e0"
     },
     "hallow.summary": {
-      "hash": "86d0692d75"
+      "hash": "f8557d99b5"
     },
     "hold-monster.summary": {
       "hash": "277c9379c0"
@@ -874,13 +874,13 @@
       "hash": "4aa4cb21d1"
     },
     "teleport.summary": {
-      "hash": "b7bfeeea0f"
+      "hash": "eaf116d67d"
     },
     "animal-shapes.summary": {
       "hash": "de7ab5b891"
     },
     "antimagic-field.summary": {
-      "hash": "1a0865f995"
+      "hash": "0d63c54db6"
     },
     "antipathysympathy.summary": {
       "hash": "6d9761692a"
@@ -925,7 +925,7 @@
       "hash": "2bb7fef1dd"
     },
     "tsunami.summary": {
-      "hash": "4ec3b2fa23"
+      "hash": "c7e29d3049"
     },
     "astral-projection.summary": {
       "hash": "6f850e0b80"
