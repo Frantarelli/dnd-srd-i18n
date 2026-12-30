@@ -188,7 +188,7 @@ ${shown
   .join('\n')}
 <h2>${esc(t.use)}</h2>
 <p>${esc(t.useNpm)}</p>
-<pre><code>npm install github:Frantarelli/dnd-srd-i18n#v${version}</code></pre>
+<pre><code>npm install dnd-srd-i18n</code></pre>
 <p>${esc(t.useFile)} <a href="${REPO}/releases/latest">ZIP</a> · ${CATALOGS.map((c) => `<a href="${up}data/${lang === 'en' ? codes[0] : lang}/${c}.json">${c}.json</a>`).join(' · ')}</p>
 <h3>${esc(t.example)}</h3>
 <pre><code>${esc(`data/en/spells.json\n{ "fireball.name": "${json('data/en/spells.json')['fireball.name']}" }\n\ndata/${lang === 'en' ? codes[0] : lang}/spells.json\n{ "fireball.name": "${sample['fireball.name'] ?? ''}" }`)}</code></pre>
@@ -302,10 +302,7 @@ export function readmes() {
     const a = text.indexOf(START);
     const b = text.indexOf(END);
     if (a < 0 || b < 0) throw new Error(`${file}: faltan las marcas de la tabla de idiomas`);
-    out[file] = (text.slice(0, a) + table + text.slice(b + END.length)).replace(
-      /dnd-srd-i18n#v\d+\.\d+\.\d+/g,
-      `dnd-srd-i18n#v${version}`,
-    );
+    out[file] = text.slice(0, a) + table + text.slice(b + END.length);
   }
   return out;
 }

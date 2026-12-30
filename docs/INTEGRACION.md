@@ -8,11 +8,11 @@ del SRD traducidos. Para aportar traducciones, ver la sección «Contribuir» de
 
 **Con npm** (fijá la versión, nunca una rama):
 
-```json
-"dependencies": { "dnd-srd-i18n": "github:Frantarelli/dnd-srd-i18n#v0.3.0" }
+```
+npm install dnd-srd-i18n --save-exact
 ```
 
-`package-lock.json` queda atado al **commit** exacto de esa etiqueta. Los archivos quedan en
+`package-lock.json` queda atado al contenido exacto de esa versión. Los archivos quedan en
 `node_modules/dnd-srd-i18n/data/`. Sin npm: la ZIP de cada [release](https://github.com/Frantarelli/dnd-srd-i18n/releases)
 o un submódulo de git (`git submodule update --remote` para actualizar).
 
