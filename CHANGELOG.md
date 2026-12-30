@@ -13,6 +13,7 @@ un idioma nuevo, menor; una corrección de texto, parche.
 - `tools/reference/pdf/`: los programas que extraen los conjuros de un PDF oficial y los comparan con el inglés.
 
 ### Corregido
+- Sanctasanctórum privado (inglés y español) tenía dos viñetas en un renglón.
 - La página web ya no enlaza catálogos vacíos de un idioma a medio hacer.
 
 ## [0.13.1] — 2026-12-30

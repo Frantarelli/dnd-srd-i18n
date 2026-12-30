@@ -23,6 +23,8 @@ Lo que sale del PDF no se retoca por estilo. Solo cambia:
 | Tempête de neige | cilindro de «6 m de diamètre» | «6 m de rayon» |
 | Contact glacial, Couteau de glace | sin punto final | con punto |
 
+Las demás diferencias corregidas, una por una, están en `correcciones.md`.
+
 Si el PDF dice lo mismo sin repetir una cifra («le quadruple de déplacement» por «4 pies por cada 1»), el
 validador lo marca. Después de leer los dos textos, la excepción se anota en `official` de `glossary.json`, con la
 clave y la cifra exactas.
