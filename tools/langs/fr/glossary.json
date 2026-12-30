@@ -414,7 +414,8 @@
       "en": "\\battack rolls?\\b",
       "flags": "i",
       "target": [
-        "jets? d'attaque"
+        "jets? d'attaque",
+        "corps à corps\\s*:|à distance\\s*:"
       ]
     },
     {
@@ -576,6 +577,56 @@
     ],
     "wind-walk.desc": [
       "1"
+    ],
+    "ankheg.actions.0.name": [
+      "6"
+    ],
+    "ape.actions.2.name": [
+      "6"
+    ],
+    "doppelganger.actions.3.name": [
+      "6"
+    ],
+    "dust-mephit.actions.0.name": [
+      "6"
+    ],
+    "ghost.actions.3.name": [
+      "6"
+    ],
+    "giant-ape.actions.0.name": [
+      "6"
+    ],
+    "ice-devil.actions.1.name": [
+      "6"
+    ],
+    "ice-mephit.actions.2.name": [
+      "6"
+    ],
+    "iron-golem.actions.3.name": [
+      "6"
+    ],
+    "magma-mephit.actions.1.name": [
+      "6"
+    ],
+    "steam-mephit.actions.1.name": [
+      "6"
+    ],
+    "swarm-of-ravens.actions.1.name": [
+      "6"
+    ],
+    "vrock.actions.2.name": [
+      "6"
+    ],
+    "gray-ooze.special_abilities.1.desc": [
+      "1"
+    ],
+    "awakened-tree.actions.0.desc": [
+      "13",
+      "2d8"
+    ],
+    "axe-beak.actions.0.desc": [
+      "5",
+      "1d6"
     ]
   }
 }
