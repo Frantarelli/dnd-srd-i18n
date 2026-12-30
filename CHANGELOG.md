@@ -14,6 +14,8 @@ un idioma nuevo, menor; una corrección de texto, parche.
 
 ### Corregido
 - Sanctasanctórum privado (inglés y español) tenía dos viñetas en un renglón.
+- Telequinesis (inglés y español) terminaba en coma: es una errata del PDF inglés; los cuatro PDF traducidos cierran ahí la frase.
+- Erratas del inglés en nueve conjuros («ends it turn», «longdead», «ninecourse»…) y un resto de texto en Antitoxina.
 - La página web ya no enlaza catálogos vacíos de un idioma a medio hacer.
 
 ## [0.13.1] — 2026-12-30
