@@ -6,11 +6,22 @@ un idioma nuevo, menor; una corrección de texto, parche.
 
 ## [Sin publicar]
 
+## [0.13.1] — 2026-12-30
+
 ### Agregado
 - El paquete está en npm: `npm install dnd-srd-i18n`. Cada versión publicada en GitHub se sube sola, sin claves guardadas.
 
 ### Cambiado
 - Los flujos usan `actions/checkout` 7.0.1 y `actions/setup-node` 7.2.0.
+
+### Corregido
+- **15 conjuros con texto faltante**, en inglés y español, frente al PDF oficial: Conjurar celestial (las dos luces), Susurros
+  discordantes y Relámpago en cadena (mejora por nivel), Salto (material), Campo antimagia, Orden imperiosa (Acercarse),
+  Disipar el bien y el mal (los dos finales), Consagrar (Resistencia), Abrir, Rayo de luna, Teletransporte, y los perfiles de
+  criatura de Animar objetos, Hallar corcel, Insecto gigante e Invocar dragón. Tsunami traía un encabezado pegado, y Guardas y
+  guardias, dos viñetas en un renglón.
+- **Pudin negro**: su reacción se llamaba «Parada» («Parry» en inglés); es «Dividirse» («Split»).
+- **Cubo gelatinoso**: Absorber decía «cuyo espacio entre el cubo»; dice «en cuyo espacio entre el cubo».
 
 ## [0.13.0] — 2026-12-29
 

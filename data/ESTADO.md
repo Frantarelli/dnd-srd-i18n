@@ -8,7 +8,7 @@ El detalle de cada entrada está en `CHECKLIST.<idioma>.md`.
 | Catálogo | Textos | Caracteres | ES |
 |---|---:|---:|:---:|
 | origin | 221 | 16662 | ✅ 100 % (221/221) |
-| spells | 988 | 239429 | ✅ 100 % (988/988) |
+| spells | 991 | 246847 | ✅ 100 % (991/991) |
 | classes | 641 | 144479 | ✅ 100 % (641/641) |
 | items | 1932 | 409326 | ✅ 100 % (1932/1932) |
 | magicitems | 1533 | 379300 | ✅ 100 % (1533/1533) |
@@ -24,7 +24,7 @@ unidades sin convertir, términos obligatorios). Para sumar un idioma:
 | Catálogo | Errores | Avisos |
 |---|---:|---:|
 | origin | 0 | 0 |
-| spells | 0 | 7 |
+| spells | 0 | 9 |
 | classes | 0 | 2 |
 | items | 0 | 24 |
 | magicitems | 0 | 15 |

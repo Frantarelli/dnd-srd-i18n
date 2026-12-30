@@ -13,7 +13,7 @@ sumar y verificar idiomas con ayuda de IA.
 | Idioma | Estado |
 |---|---|
 | Inglés (`en`) | texto original del SRD |
-| Español (`es`) | 100 %, 8.803 textos |
+| Español (`es`) | 100 %, 8.806 textos |
 <!-- idiomas:fin -->
 
 Para sumar un idioma, ver [`docs/MANUAL.md`](docs/MANUAL.md).
