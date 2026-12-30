@@ -52,26 +52,25 @@ data/es/spells.json   { "acid-arrow.name": "Flecha ácida", … }
 
 ### Desde un proyecto con npm
 
-```json
-"dependencies": { "dnd-srd-i18n": "github:Frantarelli/dnd-srd-i18n#v0.13.0" }
+```
+npm install dnd-srd-i18n --save-exact
 ```
 
-Los archivos quedan en `node_modules/dnd-srd-i18n/data/`. **Fijá siempre la versión** (la
-etiqueta): así tu aplicación cambia de traducción cuando vos decidas.
+Los archivos quedan en `node_modules/dnd-srd-i18n/data/`. `--save-exact` **fija
+la versión**: así tu aplicación cambia de traducción cuando vos decidas.
 
 ## Recibir actualizaciones y nuevos idiomas
 
 - **Idiomas disponibles:** [`data/languages.json`](data/languages.json) lista cada idioma con su
   cobertura. Una aplicación puede leerlo para ofrecer los idiomas que existan, sin tocar código:
   cuando se suma un idioma al repositorio, aparece ahí solo.
-- **Con npm:** cambiá la etiqueta de versión en tu `package.json` (por ejemplo `#v0.2.0`) y corré
-  `npm install`. Cada versión nueva se anuncia en [Releases](../../releases) y en el
+- **Con npm:** `npm install dnd-srd-i18n@latest --save-exact`. Cada versión nueva se anuncia en [Releases](../../releases) y en el
   [`CHANGELOG`](CHANGELOG.md).
 - **Con git:** `git pull`, o `git submodule update --remote` si lo usás como submódulo.
 - **Sin nada de eso:** bajá el ZIP de la última [release](../../releases).
 - Las versiones siguen SemVer: un idioma nuevo sube la versión **menor** (`0.2.0`), una
   corrección de texto la de **parche**, y un cambio de claves o de formato la **mayor**. Mientras
-  fijes la etiqueta, nada cambia por sorpresa.
+  fijes la versión, nada cambia por sorpresa.
 
 ## Versiones
 
